@@ -42,6 +42,28 @@ See GitHub's guide to [managing a custom domain](https://docs.github.com/en/page
 Commit and push to `main`; GitHub Pages rebuilds and publishes the site automatically, usually within a
 minute or two.
 
+## Help
+
+The TreasuryPro online help is in [`help/`](help/), written in Markdown and published at
+<https://www.treasury.pro/help/>. GitHub Pages renders it with Jekyll ([`_config.yml`](_config.yml)) in the layout
+[`_layouts/help.html`](_layouts/help.html), styled by [`assets/help.css`](assets/help.css). The marketing pages have no
+front matter, so Jekyll publishes them unchanged.
+
+- **One topic per business area:** `help/<area>/index.md`, plus the general topics in `help/getting-started/`. The
+  side menu lists them in [`_data/help.yml`](_data/help.yml); add a new topic there.
+- **TreasuryPro links to each page's heading.** Its **?** button opens `help/<area>/#<id>`. The area is the first
+  segment of the page's address (the second for `reports/...`), and the id is the address with every run of characters
+  other than letters and digits made one hyphen. So the page `/deposits/rates` opens `help/deposits/#deposits-rates`,
+  and its heading is written `### Deposit Rates {#deposits-rates}`. Keep those ids when you edit a heading.
+- **Checking it:** in the TreasuryPro repository, the test `HelpTopicsTests.The_online_help_has_a_heading_for_every_menu_page`
+  reads this folder (a clone beside that repository, or the folder in `CAPIX_HELP_REPO`) and lists every page that has
+  no heading here.
+- **Writing:** follow the voice in the [brand guide](brand/README.md): Australian English and sentence case for
+  headings, with the app's own Title Case names for pages, fields and buttons, in bold. Under each page's description,
+  the lines marked `{: .help-meta}` give its menu, permission and the other names Tell Me finds it by.
+- **Search** (`assets/help.js`) reads the pages listed in `help/pages.json` in the browser and splits them at their
+  headings, so there is no search index to maintain.
+
 ## Brand
 
 The TreasuryPro brand guide, design tokens, website CSS and logo files are in [`brand/`](brand/README.md).

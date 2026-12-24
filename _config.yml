@@ -1,0 +1,19 @@
+# GitHub Pages builds this site with Jekyll. The marketing pages (index.html, 404.html) have no front matter, so
+# Jekyll copies them unchanged; the help (help/**/*.md) is rendered with _layouts/help.html.
+title: TreasuryPro Help
+description: How to use TreasuryPro, treasury management software from CAPIX.
+url: https://www.treasury.pro
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+# Not published: the repository's own notes.
+exclude:
+  - README.md
+  - brand/README.md
+defaults:
+  - scope:
+      path: help
+    values:
+      layout: help

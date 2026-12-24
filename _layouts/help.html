@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% if page.url == "/help/" %}TreasuryPro Help{% else %}{{ page.title }} | TreasuryPro Help{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<meta name="theme-color" content="#0b2a4a">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="icon" href="/brand/logo/treasurypro-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brand/tokens.css">
+<link rel="stylesheet" href="/brand/components.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/help.css">
+</head>
+<body class="help">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="tp-logo tp-logo--on-deep" href="/help/" aria-label="TreasuryPro Help home">
+      <img src="/brand/logo/treasurypro-mark-white.svg" alt="" width="32" height="32">
+      <span class="tp-logo__word">Treasury<b>Pro</b> <span class="help-wordmark">Help</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/help/">Help home</a>
+      <a href="/">treasury.pro</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap help-shell">
+  <nav class="help-nav" aria-label="Help topics">
+    <form class="help-search" role="search" action="/help/" onsubmit="return false">
+      <label class="help-visually-hidden" for="help-search">Search the help</label>
+      <input type="search" id="help-search" placeholder="Search the help" autocomplete="off">
+    </form>
+    <div id="help-results" class="help-results" aria-live="polite" hidden></div>
+    {% for section in site.data.help %}
+    <h2>{{ section.title }}</h2>
+    <ul>
+      {% for item in section.pages %}
+      <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+  </nav>
+
+  <main id="main" class="help-content">
+    {{ content }}
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="legal">
+      <p>&copy; {{ site.time | date: "%Y" }} CAPIX. TreasuryPro is a product of CAPIX.</p>
+      <p>Microsoft, Dynamics 365 and Microsoft 365 are trademarks of the Microsoft group of companies.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

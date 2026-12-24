@@ -1,0 +1,207 @@
+---
+title: Deposits
+description: Deposits held for investors, their accounts, rates, payments and tax.
+---
+
+# Deposits
+
+The Deposits module manages deposits that investors place with you: the investors and their investment accounts, the rates you offer, the deposits themselves, and the interest and maturity payments made to investors, with the tax withheld.
+
+To take a new deposit for a new investor, open the account first with **New Deposit Account**, then enter the deposit with **New Deposit Contract**.
+
+## Contracts
+
+### Deposit Contracts {#deposits}
+
+Lists the deposits investors hold with you, by status. From here you view, modify and release contracts, and print confirmations and statements.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPView`, Deposits: the contracts window  
+Tell Me also finds it as: *Deposits*, *Investor Deposits*, *DP Contracts*, *Cheques Paid*, *Movements*
+{: .help-meta}
+
+### New Deposit Contract {#deposits-new}
+
+Enters a new deposit for an investment account: the type, amount, term, rate and how interest is paid.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPADDINVESTOR`, Deposits: new contracts  
+Tell Me also finds it as: *DP New Contract*, *Investor Deposit Entry*
+{: .help-meta}
+
+### Deposits Inquiry {#deposits-inquiry}
+
+Looks up an investor's accounts and deposits, with their balances and history.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPView`, Deposits: the contracts window  
+Tell Me also finds it as: *DP Inquiry*, *Deposit Enquiry*, *Investor Inquiry*
+{: .help-meta}
+
+### Deposit Payments {#deposits-payments}
+
+Pays interest and maturing deposits: choose what is due, then print the cheques and payment lists or create a direct entry file for your bank.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPRunPay`, Deposits: the payments  
+Tell Me also finds it as: *Payments*, *DP Payments*, *Payments Pool*, *Direct Entry*, *ABA File*, *Cheques*
+{: .help-meta}
+
+## Investors and accounts
+
+### Investment Accounts {#deposits-accounts}
+
+Maintains investment accounts: who owns each account, its addresses, settlement accounts and tax details. Tax file numbers are never shown.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPMODINVESTOR`, Deposits: the investment accounts and investors  
+Tell Me also finds it as: *Investors*, *Deposits Investment Accounts*, *DP Investors*
+{: .help-meta}
+
+### New Deposit Account {#deposits-accounts-new}
+
+Opens a new investment account in one step, with its investors, address and settlement account.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPMODINVESTOR`, Deposits: the investment accounts and investors  
+Tell Me also finds it as: *DP New Account*, *Add Account*
+{: .help-meta}
+
+### Deposit Investors {#deposits-investors}
+
+Maintains investors (the people and companies who own accounts) and which accounts each one owns.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPMODINVESTOR`, Deposits: the investment accounts and investors  
+Tell Me also finds it as: *Co-Investors*, *Tax Records*, *DP Investors*
+{: .help-meta}
+
+### Investor Types {#deposits-investor-types}
+
+Maintains the types of investor, such as individual, company or trust.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPMODINVESTOR`, Deposits: the investment accounts and investors  
+Tell Me also finds it as: *DP Investor Types*
+{: .help-meta}
+
+### Deposit Addresses {#deposits-addresses}
+
+Maintains investors' addresses and which accounts use them.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPMODINVESTOR`, Deposits: the investment accounts and investors  
+Tell Me also finds it as: *DP Address*
+{: .help-meta}
+
+### Deposit Settlement Accounts {#deposits-settlement-accounts}
+
+Maintains the bank accounts deposits are paid to, and which investment accounts use them.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPMODINVESTOR`, Deposits: the investment accounts and investors  
+Tell Me also finds it as: *DP Settlement*, *Settlement Account*
+{: .help-meta}
+
+## Rates and set-up
+
+### Deposit Rates {#deposits-rates}
+
+Updates the interest rates offered on deposits, by rate group, range and term.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPRATES`, Deposits: rates  
+Tell Me also finds it as: *Rates Update*, *DP Rates*, *Investor Rates*
+{: .help-meta}
+
+### Deposit Transaction Types {#deposits-setup-transaction-types}
+
+Maintains the types of deposit and how each one behaves, such as its terms, minimum amount and interest payment.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPAdmin`, Deposits: the set-up screens  
+Tell Me also finds it as: *DP Transaction Types*, *Deposits*, *Investor Deposits*
+{: .help-meta}
+
+### Deposit Rate Ranges {#deposits-setup-rate-ranges}
+
+Maintains the amount ranges that rates are set for.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPAdmin`, Deposits: the set-up screens  
+Tell Me also finds it as: *Rates Range*, *DP Rate Ranges*
+{: .help-meta}
+
+### Deposit Rate Groups {#deposits-setup-rate-groups}
+
+Maintains rate groups: which deposit types and amount ranges share a rate table.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPAdmin`, Deposits: the set-up screens  
+Tell Me also finds it as: *Rates Groups*, *DP Rate Groups*
+{: .help-meta}
+
+### Tax Office Reporting Setup {#deposits-setup-tax-office-reporting}
+
+Sets up your reporting of investors' interest to the tax office.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPAdmin`, Deposits: the set-up screens  
+Tell Me also finds it as: *ATO Setup*, *AIIR*, *Australian Taxation Office*, *DP Tax Office*
+{: .help-meta}
+
+## Reports
+
+### Deposit Transaction List {#reports-deposits-transaction-list}
+
+Lists deposit contracts.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Transaction List*, *Deposits Report*, *Deposit Contracts Report*
+{: .help-meta}
+
+### Deposit Position Report {#reports-deposits-position}
+
+Your deposit position on a date, from the audit trail.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Position*, *Deposits Position*, *Deposits Held*
+{: .help-meta}
+
+### Deposit Audit List {#reports-deposits-audit}
+
+The deposit audit trail: every change to contracts.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Audit*, *Deposit Action List*, *Deposits Audit Trail*
+{: .help-meta}
+
+### Deposit Accrued Interest Report {#reports-deposits-accrual}
+
+Interest accrued on deposits over a period.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Accrual*, *Accrued Interest Report*, *Deposits Accrued Interest*
+{: .help-meta}
+
+### Deposit Maturity by Month {#reports-deposits-maturity-by-month}
+
+Deposits maturing in each month, by type.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Maturity*, *Maturity By Month*, *Deposits Maturing*
+{: .help-meta}
+
+### Deposit Withheld Tax Report {#reports-deposits-withholding-tax}
+
+Tax withheld from investors' interest over a period, by unit.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Withholding Tax*, *Withheld Tax Report*, *Deposits Withholding Tax*
+{: .help-meta}

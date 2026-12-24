@@ -1,0 +1,31 @@
+# The help's side menu: the topics in order. Add a topic here when you add a page under help/.
+- title: Getting started
+  pages:
+    - { title: Welcome, url: /help/ }
+    - { title: Signing in, url: /help/getting-started/signing-in/ }
+    - { title: Finding your way, url: /help/getting-started/ }
+    - { title: Working with pages, url: /help/getting-started/pages/ }
+    - { title: Reports, url: /help/getting-started/reports/ }
+    - { title: Permissions, url: /help/getting-started/permissions/ }
+    - { title: Troubleshooting, url: /help/getting-started/troubleshooting/ }
+- title: Contracts
+  pages:
+    - { title: Foreign exchange, url: /help/fx/ }
+    - { title: Money market, url: /help/money-market/ }
+    - { title: Deposits, url: /help/deposits/ }
+    - { title: Amortisation, url: /help/amortisation/ }
+    - { title: Fixed interest, url: /help/fixed-income/ }
+    - { title: Interest rate swaps, url: /help/swaps/ }
+    - { title: Interest rate FRAs, url: /help/fra/ }
+    - { title: Interest rate options, url: /help/iro/ }
+    - { title: Equities, url: /help/equities/ }
+    - { title: Futures, url: /help/futures/ }
+- title: Treasury
+  pages:
+    - { title: Banking and cash book, url: /help/banking/ }
+    - { title: Market data, url: /help/market-data/ }
+    - { title: Risk management, url: /help/risk/ }
+    - { title: General ledger, url: /help/general-ledger/ }
+    - { title: Report Manager, url: /help/reports/ }
+    - { title: Enquiries and notes, url: /help/enquiries/ }
+    - { title: Administration, url: /help/admin/ }
