@@ -264,3 +264,12 @@ Menu: **Admin › Setup**
 Permission: `BSSetup`, Base system: set-up tables  
 Tell Me also finds it as: *Counters*, *Docket Numbers*, *Record Counters*
 {: .help-meta}
+
+### Email {#admin-email}
+
+Shows how TreasuryPro sends its own email (the email service and the address mail comes from) and sends a test email to check it. Administrators with write access to the set-up can send the test; it goes to your own address unless you change it. If the test doesn't arrive, look in your junk folder, then ask whoever installed TreasuryPro to check its email settings. Email is set up when TreasuryPro is installed, not on this page.
+
+Menu: **Admin › Setup**  
+Permission: `BSSetup`, Base system: set-up tables (write access to send a test)  
+Tell Me also finds it as: *Test Email*, *Email Service*, *Send Test Email*
+{: .help-meta}
