@@ -206,6 +206,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
 {: .help-meta}
 
+### Deposit Audit Balance Report {#reports-deposits-audit-balance}
+
+Each currency's deposit balance from the audit trail: the openings (new, reinvested and rate changes) less the closings dated before the first date, the same before the last date, and the net movement between them, with the totals of every currency. Tick By Action Date to take the dates the actions were entered instead of their effective dates. Filter by investor, unit, type, action and currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Audit Balance*, *Deposit Balances*, *Opening and Closing Balance*
+{: .help-meta}
+
 ### Deposit Accrued Interest Payments {#reports-deposits-accrual-current}
 
 Each deposit's interest for its whole interest period, for the periods paying in the dates chosen, with the tax withheld (no tax file number, or other), the payment and whether it is paid by direct debit or cheque, by currency and investor number with the currency's totals. Untick Show Details for the totals alone. Filter by investor, unit, type and currency.
