@@ -215,6 +215,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
 {: .help-meta}
 
+### Current Deposits Report {#reports-deposits-current}
+
+The deposit contracts paying in the period, by currency and investor number, with each one's payment instruction (DD or CHQ), rate group, rate, type, principal, report group and dates, and each currency's principal. Clear Show Details to print only the currency totals. Filter by investor, unit, type and currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Current*, *Current Deposits*, *Deposits by Currency*
+{: .help-meta}
+
 ### Deposit Period Movement Breakup Report {#reports-deposits-period-movement-breakup}
 
 Each unit's deposit movements and payments in the period one by one, by ledger level, date and investor, with the investor number and name, the transaction and the amount, and totals for each date, level and unit. Movements are chosen by the date they were processed and payments by the date paid. Filter by unit.
