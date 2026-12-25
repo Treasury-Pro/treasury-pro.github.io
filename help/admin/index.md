@@ -273,6 +273,8 @@ Tell Me also finds it as: *Counters*, *Docket Numbers*, *Record Counters*
 
 Shows how TreasuryPro sends its own email (the email service and the address mail comes from) and sends a test email to check it. Administrators with write access to the set-up can send the test; it goes to your own address unless you change it. If the test doesn't arrive, look in your junk folder, then ask whoever installed TreasuryPro to check its email settings. Email is set up when TreasuryPro is installed, not on this page.
 
+**Templates** lists the emails TreasuryPro sends, such as when a user's password changes or wrong passwords lock them out; select **Preview** to see one with sample details. **Sent Emails** lists the latest emails sent for your organisation, with whether each was sent, is waiting to be tried again, or failed. Users only receive these emails if their email address is entered on the **Users** page.
+
 Menu: **Admin › Setup**  
 Permission: `BSSetup`, Base system: set-up tables (write access to send a test)  
 Tell Me also finds it as: *Test Email*, *Email Service*, *Send Test Email*
