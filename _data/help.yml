@@ -2,6 +2,7 @@
 - title: Getting started
   pages:
     - { title: Welcome, url: /help/ }
+    - { title: What's new, url: /help/whats-new/ }
     - { title: Signing in, url: /help/getting-started/signing-in/ }
     - { title: Finding your way, url: /help/getting-started/ }
     - { title: Working with pages, url: /help/getting-started/pages/ }
