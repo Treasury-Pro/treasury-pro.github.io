@@ -188,6 +188,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Accrual*, *Accrued Interest Report*, *Deposits Accrued Interest*
 {: .help-meta}
 
+### Deposit Movements {#reports-deposits-movement}
+
+The deposit movements effective in the period, by currency and the deposit transaction that made them, with each movement's ledger code, debit, credit and tax withheld, and each currency's totals, net and number of items. Choose one line for each movement or one for each ledger code of a deposit, and untick Show Details to print only the totals. Filter by investor, unit, type, ledger code and currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Movements*, *Deposit Movement Report*, *Ledger Movements*
+{: .help-meta}
+
 ### Deposit Maturity by Month {#reports-deposits-maturity-by-month}
 
 Deposits maturing in each month, by type.
