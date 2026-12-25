@@ -206,6 +206,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
 {: .help-meta}
 
+### Deposit Payments Pool Report {#reports-deposits-payments}
+
+The deposit payments due by the end of the period, unpaid and paid, by currency, investor and the movement each pays: the movement's interest, tax withheld and amount, each payment's settlement record (pay date, cheque, account, when it was paid or cancelled) and each movement's deposit record. Each currency's totals divide the payments into paid before, in and after the period, owed, unpaid, unlisted and cancelled. Untick Show Settlement Records or Show Deposit Records for a shorter report. Filter by investor, unit, type and currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Payments Pool*, *Payment Report*, *Deposit Payments*
+{: .help-meta}
+
 ### Deposit Maturity by Month {#reports-deposits-maturity-by-month}
 
 Deposits maturing in each month, by type.
