@@ -29,6 +29,10 @@ On your organisation's network, TreasuryPro may sign you in with your Windows ac
 
 Select your initials at the top right, then **Sign Out**. Your sign-in also ends after a period without use.
 
+## Your sign-ins are recorded
+
+For your organisation's security, TreasuryPro records each sign-in and sign-out, each wrong password, and each password change, with the time and your browser's address. Your administrator can ask CAPIX for these records.
+
 ## Your client
 
 Each sign-in belongs to one client: the organisation whose data you work with. Its name is in the account menu and the **Client** panel (the building icon). If you need access to another client, ask your administrator.
