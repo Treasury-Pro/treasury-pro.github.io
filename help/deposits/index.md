@@ -215,6 +215,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
 {: .help-meta}
 
+### Deposit Period Movement Breakup Report {#reports-deposits-period-movement-breakup}
+
+Each unit's deposit movements and payments in the period one by one, by ledger level, date and investor, with the investor number and name, the transaction and the amount, and totals for each date, level and unit. Movements are chosen by the date they were processed and payments by the date paid. Filter by unit.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Period Movement Breakup*, *Movement Breakup*, *Movements by Investor*
+{: .help-meta}
+
 ### Deposit Audit Balance Report {#reports-deposits-audit-balance}
 
 Each currency's deposit balance from the audit trail: the openings (new, reinvested and rate changes) less the closings dated before the first date, the same before the last date, and the net movement between them, with the totals of every currency. Tick By Action Date to take the dates the actions were entered instead of their effective dates. Filter by investor, unit, type, action and currency.
