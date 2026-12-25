@@ -47,6 +47,15 @@ Permission: `DPRunPay`, Deposits: the payments
 Tell Me also finds it as: *Payments*, *DP Payments*, *Payments Pool*, *Direct Entry*, *ABA File*, *Cheques*
 {: .help-meta}
 
+### Deposits End of Year Interest Notice {#deposits-interest-notices}
+
+Prints the end of year interest statement: a page for each investor with each deposit's interest in the dates chosen, the withholding tax and the amount paid, and the totals. Choose the dates (the To date is the end of the financial year the statement names) and one investor or all. The interest is the movements on the ledger codes marked as taxable interest.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPStatement`, Deposits: end of year interest notices  
+Tell Me also finds it as: *YTD Interest Notice*, *End of Year Interest Statement*, *Annual Interest Statement*, *DP Interest Notice*
+{: .help-meta}
+
 ## Investors and accounts
 
 ### Investment Accounts {#deposits-accounts}
@@ -222,6 +231,7 @@ A letter to each investor whose deposit is marked Reminder and matures in the da
 Menu: **Contracts › Reporting**  
 Permission: `RPManager`, Reports: the Report Manager  
 Tell Me also finds it as: *Term Deposit Expiry Notice*, *Deposit Reminders*, *Maturity Letters*
+{: .help-meta}
 
 ### Deposit Minors TFN Report {#reports-deposits-minors-tfn}
 
