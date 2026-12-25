@@ -206,6 +206,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
 {: .help-meta}
 
+### Deposit Cashflow Report {#reports-deposits-cashflow}
+
+The open deposit contracts whose interest period ends between the two dates, by month: each contract's next interest, shown as a reinvestment when the type capitalises it or a payout when it pays it, with each month's totals and the report's. Filter by investor, unit, type, interest payment and currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Cashflow*, *Deposit Cashflow*, *Interest Cashflow*
+{: .help-meta}
+
 ### Deposit Ledger Codes Report {#reports-deposits-ledger-codes}
 
 The deposit ledger codes: each code's description, whether it is a credit (cr) or a debit (dr), and whether its interest is taxable. The report has no options.
