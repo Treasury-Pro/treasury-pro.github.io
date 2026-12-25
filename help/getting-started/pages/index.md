@@ -20,6 +20,7 @@ A card shows one record, such as a contract. Its fields are grouped in **FastTab
 - Fields you must fill in are marked. TreasuryPro checks your entries when you save and explains anything it cannot accept.
 - Many fields fill in or recalculate as you type: for example, a maturity date that falls on a weekend or holiday is moved to a business day, and amounts are recalculated when a rate changes. Where a date is not a business day, TreasuryPro asks whether to keep it.
 - Rates and amounts are shown and entered at their full precision.
+- On a new contract, double-click the **Docket** field (or select **New Docket**) to fill in the next docket number.
 - Nothing is saved until you select **Save** (or the page's equivalent, such as **OK**). To leave without saving, select **Cancel** or **Back**.
 - Every change to a contract is recorded in its audit trail, with who made it and when.
 
