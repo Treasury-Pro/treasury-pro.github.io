@@ -197,6 +197,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Movements*, *Deposit Movement Report*, *Ledger Movements*
 {: .help-meta}
 
+### Deposit Period Movement Report {#reports-deposits-period-movement}
+
+Each unit's deposit movements and payments in the period, one line for each date, with columns for principal and interest withdrawals, withholding tax, penalty amounts, total banking and the term and on-call interest credited, and the date's movement. Each unit has its totals; the unit total's Movement is the running total from the start of the report, as in the Access edition. Filter by unit.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
+{: .help-meta}
+
 ### Deposit Maturity by Month {#reports-deposits-maturity-by-month}
 
 Deposits maturing in each month, by type.
