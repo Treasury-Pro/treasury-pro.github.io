@@ -222,6 +222,14 @@ A letter to each investor whose deposit is marked Reminder and matures in the da
 Menu: **Contracts › Reporting**  
 Permission: `RPManager`, Reports: the Report Manager  
 Tell Me also finds it as: *Term Deposit Expiry Notice*, *Deposit Reminders*, *Maturity Letters*
+
+### Deposit Minors TFN Report {#reports-deposits-minors-tfn}
+
+The resident individual investors who quote the tax file number exemption *Investor Under 16* and are 16 or under, with their investor number, address and date of birth. The age is counted in calendar years, so an investor who turns 17 later this year is still listed; an investor with no date of birth is not. The tax file number itself is not printed.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP TFN Exception*, *Investors Under 16*, *TFN Exemption*
 {: .help-meta}
 
 ### Deposit Accrued Interest Payments {#reports-deposits-accrual-current}
