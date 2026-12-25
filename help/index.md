@@ -9,8 +9,6 @@ TreasuryPro by CAPIX is treasury management software you use in your browser. Th
 
 > **Help for the page you are on:** select **?** in the top bar of TreasuryPro. The help opens at that page's topic.
 
-**[What's new](whats-new/):** recent changes, newest first. Latest: sign in with your email address, and lock-out after ten wrong passwords.
-
 ## Getting started
 
 - [Signing in](getting-started/signing-in/): signing in and out, and changing your password.
