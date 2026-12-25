@@ -206,6 +206,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
 {: .help-meta}
 
+### Deposit Accrued Interest Payments {#reports-deposits-accrual-current}
+
+Each deposit's interest for its whole interest period, for the periods paying in the dates chosen, with the tax withheld (no tax file number, or other), the payment and whether it is paid by direct debit or cheque, by currency and investor number with the currency's totals. Untick Show Details for the totals alone. Filter by investor, unit, type and currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Accrual Current*, *Accrued Interest*, *Deposit Interest Withheld*
+{: .help-meta}
+
 ### Deposit Accrued Interest Report as At {#reports-deposits-accrual-as-at}
 
 The interest accrued at a date on each deposit interest period running then (started on or before the date, finishing after it): the days accrued, the principal, rate and interest payment, the income (the interest and the period's accumulations) and the tax withheld, by currency and unit with their totals. Untick Show Details for the totals alone. Filter by investor, unit, type and currency.
