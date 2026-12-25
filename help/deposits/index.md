@@ -197,6 +197,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Maturity*, *Maturity By Month*, *Deposits Maturing*
 {: .help-meta}
 
+### Deposit Projected Maturity {#reports-deposits-projected-maturity}
+
+Deposits by report group and the period they mature in (six-monthly to start with; choose annual to daily periods and the date they start from), with each period's principal, lowest, highest and average rate and number of investments. Deposits with no maturity date are listed first; deposits maturing before the date are left out.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Projected Maturity*, *Projected Maturity By Six Months*, *Maturity By Period*
+{: .help-meta}
+
 ### Deposit Withheld Tax Report {#reports-deposits-withholding-tax}
 
 Tax withheld from investors' interest over a period, by unit.
