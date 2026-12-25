@@ -220,7 +220,7 @@ Permission: `BSParties`, Base system: counterparties
 
 ### Users {#admin-users}
 
-Maintains TreasuryPro users and links each one to the account they sign in with.
+Maintains TreasuryPro users and links each one to the account they sign in with. Each user can also be given an email address, such as name@example.com, so TreasuryPro can send them email. The address is checked as you type: enter one plain address, without a name or a second address, and Save stays unavailable until it is valid. Clear the box and save to remove it. Two users may share an address, such as a team mailbox; nobody signs in with it.
 
 Menu: **Admin › Users**  
 Permission: `BSUsers`, Base system: maintain users  
