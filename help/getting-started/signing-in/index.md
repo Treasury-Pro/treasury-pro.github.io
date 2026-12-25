@@ -13,9 +13,9 @@ If your organisation uses Microsoft Entra ID or another identity provider, Treas
 
 ## With a TreasuryPro password
 
-Otherwise you sign in with a sign-in name and password that an administrator gave you. Enter them on the **Sign In** page.
+Otherwise you sign in on the **Sign In** page with your email address (or your Windows network account, such as CORP\jsmith) and the password an administrator gave you.
 
-- After several wrong passwords, signing in is locked for 15 minutes. An administrator can clear the lock by setting a new password for you.
+- After ten wrong passwords (your organisation may set another number) you are locked out of TreasuryPro for security reasons. Contact your administrator, who can let you back in.
 - Your organisation sets the password rules: how long a password must be, what it must contain, and how many days it lasts.
 - When your password has expired, TreasuryPro offers to change it after you sign in.
 

@@ -220,7 +220,11 @@ Permission: `BSParties`, Base system: counterparties
 
 ### Users {#admin-users}
 
-Maintains TreasuryPro users and links each one to the account they sign in with. Each user can also be given an email address, such as name@example.com, so TreasuryPro can send them email. The address is checked as you type: enter one plain address, without a name or a second address, and Save stays unavailable until it is valid. Clear the box and save to remove it. Two users may share an address, such as a team mailbox; nobody signs in with it.
+Maintains TreasuryPro users and links each one to the account they sign in with. Each user can also be given an email address, such as name@example.com, so TreasuryPro can send them email. The address is checked as you type: enter one plain address, without a name or a second address, and Save stays unavailable until it is valid. Clear the box and save to remove it. Users who have a TreasuryPro password sign in with their email address or their network account, so no two of them may share one; users who sign in otherwise may share an address, such as a team mailbox.
+
+The **Active** tick decides whether a user can sign in. After ten wrong passwords (or the number set in Security Settings) TreasuryPro makes the user inactive and tells them to contact their administrator. To let them back in, tick **Active** and select **Save**. You cannot make yourself inactive.
+
+**TreasuryPro Password** gives a user a password, or changes or removes it. The user needs an email address or a network account first.
 
 Menu: **Admin › Users**  
 Permission: `BSUsers`, Base system: maintain users  

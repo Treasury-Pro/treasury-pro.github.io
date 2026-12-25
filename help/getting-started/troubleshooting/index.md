@@ -31,5 +31,6 @@ Either you do not have permission for it, or the page is not yet available in Tr
 
 ## You cannot sign in
 
-- Check your sign-in name and password. After several wrong passwords, signing in is locked for 15 minutes.
+- Check your email address (or network account) and password.
+- If TreasuryPro says you have been locked out, too many wrong passwords made your user inactive. Contact your administrator.
 - If your organisation's account is refused, your organisation may not be set up in TreasuryPro yet, or your sign-in may not be linked to a user. Ask your administrator.
