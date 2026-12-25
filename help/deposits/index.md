@@ -206,6 +206,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
 {: .help-meta}
 
+### Deposit Balances Statistics by Size {#reports-deposits-balance-statistics}
+
+The deposit contracts counted and summed by size of account, from up to $5 to over $100,000 (each thousand dollars from $1,000 to $100,000), with each size's share of the number of accounts and of the amount held, and the totals. The report has no options.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Balance Statistics*, *Balances by Size*, *Account Size*
+{: .help-meta}
+
 ### Deposit Cashflow Report {#reports-deposits-cashflow}
 
 The open deposit contracts whose interest period ends between the two dates, by month: each contract's next interest, shown as a reinvestment when the type capitalises it or a payout when it pays it, with each month's totals and the report's. Filter by investor, unit, type, interest payment and currency.
