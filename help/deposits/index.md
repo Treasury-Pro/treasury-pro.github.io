@@ -206,6 +206,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
 {: .help-meta}
 
+### Deposit Ledger Codes Report {#reports-deposits-ledger-codes}
+
+The deposit ledger codes: each code's description, whether it is a credit (cr) or a debit (dr), and whether its interest is taxable. The report has no options.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Ledger Codes*, *Ledger Codes List*
+{: .help-meta}
+
 ### Deposit Short Trial Balance {#reports-deposits-short-trial-balance}
 
 The open deposit contracts by unit and transaction type: the number of accounts on file, the balances held and the interest projected to the end of the current quarter (each contract's interest to its period's finish or the quarter's end, whichever is first, with its calls' interest), with each unit's totals and the report's. Filter by unit.
