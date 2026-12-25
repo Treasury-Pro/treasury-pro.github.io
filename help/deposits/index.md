@@ -206,6 +206,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
 {: .help-meta}
 
+### Deposit Accrued Interest Report as At {#reports-deposits-accrual-as-at}
+
+The interest accrued at a date on each deposit interest period running then (started on or before the date, finishing after it): the days accrued, the principal, rate and interest payment, the income (the interest and the period's accumulations) and the tax withheld, by currency and unit with their totals. Untick Show Details for the totals alone. Filter by investor, unit, type and currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Accrual As At*, *Accrued Interest As At*, *Deposit Accrual*
+{: .help-meta}
+
 ### Deposit Balances Statistics by Size {#reports-deposits-balance-statistics}
 
 The deposit contracts counted and summed by size of account, from up to $5 to over $100,000 (each thousand dollars from $1,000 to $100,000), with each size's share of the number of accounts and of the amount held, and the totals. The report has no options.
