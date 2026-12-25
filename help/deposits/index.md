@@ -215,6 +215,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Audit Balance*, *Deposit Balances*, *Opening and Closing Balance*
 {: .help-meta}
 
+### Deposit Expiry Notice {#reports-deposits-expiry-notices}
+
+A letter to each investor whose deposit is marked Reminder and matures in the dates chosen, one page each, in maturity order. The letter is dated the day it is printed and gives the account number, expiry date, amount, the current interest period's interest and the total for reinvestment, and says whether the interest runs to the end of the term or the quarter. It tells the investor that the deposit is reinvested for a similar term unless they ask in writing for a refund.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Term Deposit Expiry Notice*, *Deposit Reminders*, *Maturity Letters*
+{: .help-meta}
+
 ### Deposit Accrued Interest Payments {#reports-deposits-accrual-current}
 
 Each deposit's interest for its whole interest period, for the periods paying in the dates chosen, with the tax withheld (no tax file number, or other), the payment and whether it is paid by direct debit or cheque, by currency and investor number with the currency's totals. Untick Show Details for the totals alone. Filter by investor, unit, type and currency.
