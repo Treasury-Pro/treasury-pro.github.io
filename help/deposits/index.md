@@ -206,6 +206,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *DP Period Movement*, *Movement Report*, *Daily Movements by Unit*
 {: .help-meta}
 
+### Deposit Short Trial Balance {#reports-deposits-short-trial-balance}
+
+The open deposit contracts by unit and transaction type: the number of accounts on file, the balances held and the interest projected to the end of the current quarter (each contract's interest to its period's finish or the quarter's end, whichever is first, with its calls' interest), with each unit's totals and the report's. Filter by unit.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *DP Short Trial Balance*, *Trial Balance*, *Projected Interest*
+{: .help-meta}
+
 ### Deposit Payments Pool Report {#reports-deposits-payments}
 
 The deposit payments due by the end of the period, unpaid and paid, by currency, investor and the movement each pays: the movement's interest, tax withheld and amount, each payment's settlement record (pay date, cheque, account, when it was paid or cancelled) and each movement's deposit record. Each currency's totals divide the payments into paid before, in and after the period, owed, unpaid, unlisted and cancelled. Untick Show Settlement Records or Show Deposit Records for a shorter report. Filter by investor, unit, type and currency.
