@@ -79,6 +79,15 @@ Permission: `DPQTRUN`, Deposits: quarter run
 Tell Me also finds it as: *Quarter Run*, *Interest Run*, *DP Quarter Run*, *Interest Accrual*, *Renewals*
 {: .help-meta}
 
+### Deposits Held at Maturity {#deposits-held-at-maturity}
+
+Lists the term deposits that have matured and been held by the quarter run, for example because they had no maturity action or their maturity action was Hold. Tick the contracts, choose a new maturity action (a transaction type to renew into, Pay or Hold) and select Reset; the next quarter run then acts on them. Each change is recorded in the contract's audit trail.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPClosed`, Deposits: contract close  
+Tell Me also finds it as: *Contract Close*, *Reset Maturity Action*, *Contracts Held at Maturity*, *DP Contract Close*
+{: .help-meta}
+
 ## Investors and accounts
 
 ### Investment Accounts {#deposits-accounts}
