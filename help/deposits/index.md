@@ -15,6 +15,8 @@ To take a new deposit for a new investor, open the account first with **New Depo
 
 Lists the deposits investors hold with you, by status. From here you view, modify and release contracts, and print confirmations and statements.
 
+On an at-call account, **Call +/-** adds an amount to the account or withdraws one at an effective date in its current period (permission `DPCall`). The interest to that date is held and paid with the period's interest, a withdrawal is paid to the investor's settlement account, and the account takes the rate for its new balance.
+
 Menu: **Contracts › Short Term Debt/Investments**  
 Permission: `DPView`, Deposits: the contracts window  
 Tell Me also finds it as: *Deposits*, *Investor Deposits*, *DP Contracts*, *Cheques Paid*, *Movements*
