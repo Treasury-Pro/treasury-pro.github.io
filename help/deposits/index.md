@@ -17,6 +17,8 @@ Lists the deposits investors hold with you, by status. From here you view, modif
 
 On an at-call account, **Call +/-** adds an amount to the account or withdraws one at an effective date in its current period (permission `DPCall`). The interest to that date is held and paid with the period's interest, a withdrawal is paid to the investor's settlement account, and the account takes the rate for its new balance.
 
+**Payout** closes a contract at an effective date in its current period (permission `DPPayout`). The interest to that date and any interest held are paid, or added to the balance first when an at-call account's type does not pay interest, and the principal is paid to the investor. Paying out a term deposit before its maturity also needs `DPEarly`, and takes a penalty, which is deducted from the principal paid.
+
 Menu: **Contracts › Short Term Debt/Investments**  
 Permission: `DPView`, Deposits: the contracts window  
 Tell Me also finds it as: *Deposits*, *Investor Deposits*, *DP Contracts*, *Cheques Paid*, *Movements*
