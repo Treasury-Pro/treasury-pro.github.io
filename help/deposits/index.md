@@ -19,6 +19,8 @@ On an at-call account, **Call +/-** adds an amount to the account or withdraws o
 
 **Payout** closes a contract at an effective date in its current period (permission `DPPayout`). The interest to that date and any interest held are paid, or added to the balance first when an at-call account's type does not pay interest, and the principal is paid to the investor. Paying out a term deposit before its maturity also needs `DPEarly`, and takes a penalty, which is deducted from the principal paid.
 
+**Partial** pays out part of a term deposit before its maturity (permissions `DPSwitch` and `DPEarly`). Enter the effective date, in the current interest period, and the amount to withdraw; it is paid to the investor and the contract continues with the rest. The period's interest is calculated on the remaining amount, and no penalty is taken.
+
 **Renew** replaces a matured term deposit with a new contract (permission `DPRenew`). It is offered on a term deposit in its last period, and can be used once the quarter run has paid that period's interest. The new contract keeps the investor, rates group, unit and currency and starts on the maturity date; choose its transaction type, amount and term as for a new contract. If the new amount is less than the matured amount, the difference is paid to the investor.
 
 Menu: **Contracts › Short Term Debt/Investments**  
