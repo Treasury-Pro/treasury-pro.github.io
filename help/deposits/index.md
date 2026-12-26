@@ -56,6 +56,15 @@ Permission: `DPStatement`, Deposits: end of year interest notices
 Tell Me also finds it as: *YTD Interest Notice*, *End of Year Interest Statement*, *Annual Interest Statement*, *DP Interest Notice*
 {: .help-meta}
 
+### Deposits Quarter Run {#deposits-quarter-run}
+
+Runs the deposits' interest and maturities to the effective run date: it accrues interest (cutting a period where a rate changes mid-term), reinvests or pays out the interest due, and renews, transfers to the investor's at-call account or pays out each deposit that has matured. Choose the run date (you are asked again when it is more than 14 days from today) and, optionally, a single docket, then Start. The run makes passes until one finds nothing to do; each pass is kept as a whole or not at all, and Cancel rolls back the pass under way. The run is refused while a deposit has no investor, rate type or transaction type.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPQTRUN`, Deposits: quarter run  
+Tell Me also finds it as: *Quarter Run*, *Interest Run*, *DP Quarter Run*, *Interest Accrual*, *Renewals*
+{: .help-meta}
+
 ## Investors and accounts
 
 ### Investment Accounts {#deposits-accounts}
