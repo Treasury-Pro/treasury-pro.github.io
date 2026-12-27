@@ -88,6 +88,16 @@ Permission: `DPClosed`, Deposits: contract close
 Tell Me also finds it as: *Contract Close*, *Reset Maturity Action*, *Contracts Held at Maturity*, *DP Contract Close*
 {: .help-meta}
 
+### Deposit Exports {#deposits-exports}
+
+Makes the files the deposits send outside TreasuryPro. **Maturing Letters** downloads, as a CSV file for Excel or a mail merge, the contracts of a rates group (or of every group) maturing between the dates given, each with the investor's name and default address, the contract's maturity action and the rate that action's type would pay on the amount. The DeskBank payment file of the direct debit payments is made on the Deposit Payments page, with **Direct Entry File**. The tax office files (the TFN report and the AIIR file) are not made by TreasuryPro, because it never reads the investors' tax file numbers.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPIMEX`, Deposits: exports  
+Tell Me also finds it as: *Exports*, *Maturing Deposit Letter*, *Maturing Security Letter*, *DP Exports*
+{: .help-meta}
+
+
 ## Investors and accounts
 
 ### Investment Accounts {#deposits-accounts}
