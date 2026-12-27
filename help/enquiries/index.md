@@ -22,6 +22,8 @@ Tell Me also finds it as: *Database Find*, *Find Contact Details*, *Search*
 
 The dealer's blotter: the contracts dealt on a day, across modules.
 
+Choose a view: FX, money market, fixed interest or equity contracts, the equity contracts summarised at each stock's latest close with their gain or loss, fees, global limits, limits, credit facilities, bank account balances or cashbook projections. Filter it by institution and, for most views, by unit.
+
 Menu: **Reports › Screen Enquiries**  
 Permission: depends on what you do on the page  
 Tell Me also finds it as: *Dealer's Blotter*, *Blotter*
