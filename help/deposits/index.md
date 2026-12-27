@@ -99,7 +99,7 @@ Tell Me also finds it as: *Exports*, *Maturing Deposit Letter*, *Maturing Securi
 
 ### Deposit Statements {#deposits-statements}
 
-Prints account statements for several deposits. Choose the **Target**, Deposits or Investors, and a docket or an investor in **Selection** (or All); the open deposits chosen are listed, each with **Preview** and **Send to Excel** for its statement. A statement covers the **From** and **To** dates given; with From left empty it starts on the deposit's own start date, and To is today unless you change it. A single deposit's statement is also on its contract page.
+Prints account statements for several deposits. Choose the **Target**, Deposits or Investors, and a docket or an investor in **Selection** (or All); the open deposits chosen are listed, each with **Preview** and **Send to Excel** for its statement. A statement covers the **From** and **To** dates given; with From left empty it starts on the deposit's own start date, and To is today unless you change it. Tick **Closed Deposits** to choose from the deposits that have been closed, for their final statements. A single deposit's statement is also on its contract page.
 
 Menu: **Contracts › Short Term Debt/Investments**  
 Permission: `DPView`, Deposits: the contracts window  
