@@ -201,6 +201,24 @@ Permission: `DPAdmin`, Deposits: the set-up screens
 Tell Me also finds it as: *ATO Setup*, *AIIR*, *Australian Taxation Office*, *DP Tax Office*
 {: .help-meta}
 
+### Deposits Payout Account Setup {#deposits-setup-payout-account}
+
+Sets up the bank account the deposits are paid out of (its bank, BSB and account number, and a contact) and the DeskBank file parameters: the user name, user number, entry description and remitter name. The direct entry file made on the Deposit Payments page uses them, with this account as its trace account.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPAdmin`, Deposits: the set-up screens  
+Tell Me also finds it as: *Payout Account*, *DeskBank Parameters*, *Direct Entry Setup*, *DP Payout Account*
+{: .help-meta}
+
+### Withholding Tax Rates {#deposits-setup-withholding-tax}
+
+Sets the withholding tax rate of each country, as a percentage. An investor who has quoted a tax file number has no tax withheld. A non-resident investor's interest is taxed at their tax country's rate, or at Australia's (AU) when their country has none; a resident who has not quoted a tax file number is taxed at Australia's rate. Each country has one rate. Select **New** to add a country, and **Save** to keep the changes.
+
+Menu: **Contracts › Short Term Debt/Investments**  
+Permission: `DPAdmin`, Deposits: the set-up screens  
+Tell Me also finds it as: *Withholding Tax*, *Non-Resident Withholding Tax*, *DP Withholding Tax Rates*
+{: .help-meta}
+
 ## Reports
 
 ### Deposit Transaction List {#reports-deposits-transaction-list}
