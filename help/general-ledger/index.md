@@ -61,6 +61,6 @@ Tell Me also finds it as: *General Journal Mappings*, *Edit GL Mapping*
 Creates the general ledger journals for a period from the mappings of a journal template. Choose the template and the run period (it starts the day after the last saved batch), then **Create**. The journals appear in the grid and any exceptions (transactions without a mapping, or with no exchange rate) are listed above it. **Save** stores them as a batch and moves the run period on; the accruals and revaluations of the last batch are reversed in the next one. Enter a docket in **For Docket** and choose **View** to see one contract's journals without saving them. **Load History Journals** shows a saved batch, and **UnSave** deletes it. TreasuryPro makes the Money Market journals so far; a run lists the other modules it does not make yet.
 
 Menu: **Accounting › GL Group**  
-Permission: `GL_RUN`, General ledger: journals (read to view, write to create, save and delete)  
+Permission: `GL_RUN`, General ledger: run journals (read to view, write to create, save and delete)  
 Tell Me also finds it as: *General Journals*, *Create/Edit GL*
 {: .help-meta}
