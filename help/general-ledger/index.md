@@ -62,6 +62,8 @@ Creates the general ledger journals for a period from the mappings of a journal 
 
 For a template that makes detailed journals, **Add Journals** adds a credit and debit pair to the journals shown, and each line's **Edit** and **Delete** change or remove its pair. Enter the credit's details; the debit takes the same details with its own account and the amounts negated. The exchange rate works out the home amount.
 
+**Export** downloads the journals shown as a file in the template's output format, chosen on General Ledger Setup (ExoNet, Glamr, Oracle Financial, People Soft, SAP Interface, SAP BAT, SAP Shell, Sun Financials, Finance One, Unibis, Vision XL or ODBC). The ODBC format downloads the journals as a delimited file with headings, for loading into your own database.
+
 Menu: **Accounting › GL Group**  
 Permission: `GL_RUN`, General ledger: run journals (read to view, write to create, save and delete)  
 Tell Me also finds it as: *General Journals*, *Create/Edit GL*
