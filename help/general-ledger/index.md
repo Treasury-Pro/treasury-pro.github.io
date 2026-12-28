@@ -58,9 +58,31 @@ Tell Me also finds it as: *General Journal Mappings*, *Edit GL Mapping*
 
 ### General Ledger Journals {#general-ledger-journals}
 
-Creates the general ledger journals for a period from the mappings of a journal template. Choose the template and the run period (it starts the day after the last saved batch), then **Create**. The journals appear in the grid and any exceptions (transactions without a mapping, or with no exchange rate) are listed above it. **Save** stores them as a batch and moves the run period on; the accruals and revaluations of the last batch are reversed in the next one. Enter a docket in **For Docket** and choose **View** to see one contract's journals without saving them. **Load History Journals** shows a saved batch, and **UnSave** deletes it. TreasuryPro makes the Money Market journals so far; a run lists the other modules it does not make yet.
+Creates the general ledger journals for a period from the mappings of a journal template. Choose the template and the run period (it starts the day after the last saved batch), then **Create**. The journals appear in the grid and any exceptions (transactions without a mapping, or with no exchange rate) are listed above it. **Save** stores them as a batch and moves the run period on; the accruals and revaluations of the last batch are reversed in the next one. Enter a docket in **For Docket** and choose **View** to see one contract's journals without saving them. **Load History Journals** shows a saved batch, and **UnSave** deletes it. A run makes the journals of every module: money market, FX, FX options, swaps, fixed interest, fees processing, amortisation, banking and equities.
+
+For a template that makes detailed journals, **Add Journals** adds a credit and debit pair to the journals shown, and each line's **Edit** and **Delete** change or remove its pair. Enter the credit's details; the debit takes the same details with its own account and the amounts negated. The exchange rate works out the home amount.
 
 Menu: **Accounting › GL Group**  
 Permission: `GL_RUN`, General ledger: run journals (read to view, write to create, save and delete)  
 Tell Me also finds it as: *General Journals*, *Create/Edit GL*
+{: .help-meta}
+
+## Reporting
+
+### GL Journal File {#reports-general-ledger-journal-file}
+
+Prints the journals shown on General Ledger Journals by journal number, under the default template's run period. Tick modules, actions, accounts, prefixes or suffixes to print only those; leave a list empty for all of them.
+
+Menu: **Accounting › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *General Ledger Journals File*, *Pending Journals*
+{: .help-meta}
+
+### GL Mapping Details {#reports-general-ledger-mapping-details}
+
+Prints each journal template's mappings by module, journal type, transaction action and field, with the unit, currency, type, transaction type and the debit and credit accounts. Tick templates to print only those.
+
+Menu: **Accounting › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *General Ledger Mapping Details*, *Journal Mappings Report*
 {: .help-meta}
