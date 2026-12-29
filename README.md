@@ -37,10 +37,35 @@ DNS for `treasury.pro` must point at GitHub Pages:
 
 See GitHub's guide to [managing a custom domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
+### FAQ
+
+The FAQ at [`/faq/`](faq/index.html) shows the questions and answers in [`_data/faq.yml`](_data/faq.yml), and gives
+search engines the same answers as FAQPage structured data. Edit the YAML to add or change a question; keep each answer
+true to the home page or the help topic it links. `/FAQ` ([`FAQ.html`](FAQ.html)) redirects to `/faq/`.
+
+### Support chat
+
+Every page (`index.html`, `404.html` and `_layouts/help.html`) loads [`assets/chat.js`](assets/chat.js), the Chatwoot
+website widget from `https://support.treasury.pro`. It uses the same TreasuryPro website inbox as app.treasury.pro, so
+`www.treasury.pro` must be listed in that inbox's website domains in Chatwoot. Visitors here are anonymous; each
+conversation's contact carries the custom attribute `site` (`www.treasury.pro`) to tell it apart from the app's.
+
 ### Publishing changes
 
 Commit and push to `main`; GitHub Pages rebuilds and publishes the site automatically, usually within a
 minute or two.
+
+### Building the site locally
+
+The [`Gemfile`](Gemfile) pins the same Jekyll, plugins and Liquid as GitHub Pages. With Ruby 3.3 and its DevKit
+installed (on Windows: `winget install RubyInstallerTeam.RubyWithDevKit.3.3`):
+
+```sh
+bundle install
+bundle exec jekyll serve   # http://localhost:4000, rebuilt on every change
+```
+
+The output goes to `_site/`, which is not committed.
 
 ## Help
 

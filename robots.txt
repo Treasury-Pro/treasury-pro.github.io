@@ -1,2 +1,6 @@
+# www.treasury.pro: the TreasuryPro home page, its FAQ and its online help. Everything here is public, and search engines and
+# AI crawlers are welcome; llms.txt guides AI tools to the site. (The TreasuryPro application, app.treasury.pro, is behind sign-in and has its own robots.txt.)
 User-agent: *
 Allow: /
+
+Sitemap: https://www.treasury.pro/sitemap.xml

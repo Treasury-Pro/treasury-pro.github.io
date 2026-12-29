@@ -16,6 +16,7 @@ TreasuryPro is the web-based, software-as-a-service edition of CAPIX Treasury So
 In TreasuryPro, the **?** button in the top bar opens the help at the topic for the page you are on.
 
 - [TreasuryPro home page]({{ "/" | absolute_url }}): what TreasuryPro is and who it is for.
+- [Frequently asked questions]({{ "/faq/" | absolute_url }}): what TreasuryPro does, how it works with Dynamics 365, hosting and security, and getting a demo.
 {% for section in site.data.help %}
 ## {{ section.title }}
 {% for item in section.pages %}{% assign doc = site.pages | where: "url", item.url | first %}
@@ -24,5 +25,6 @@ In TreasuryPro, the **?** button in the top bar opens the help at the topic for 
 {% endfor %}
 ## Optional
 
-- [Sitemap]({{ "/sitemap.json" | absolute_url }}): every page of the site, with its title and description, as JSON.
+- [The FAQ and the complete help]({{ "/llms-full.txt" | absolute_url }}): the FAQ and every help topic above in one Markdown file.
+- [Sitemap]({{ "/sitemap.json" | absolute_url }}): every page of the site, with its title and description, as JSON (also [sitemap.xml]({{ "/sitemap.xml" | absolute_url }}) for search engines).
 - [CAPIX Treasury Software](https://www.capix.net): the company that makes TreasuryPro.

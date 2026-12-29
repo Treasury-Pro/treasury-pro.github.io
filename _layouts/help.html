@@ -12,6 +12,37 @@
 <link rel="stylesheet" href="/brand/components.css">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/help.css">
+<link rel="alternate" type="text/markdown" href="{{ "/llms-full.txt" | absolute_url }}" title="The whole help, for large language models">
+{%- assign help_section = nil -%}
+{%- for section in site.data.help -%}{%- for item in section.pages -%}{%- if item.url == page.url -%}{%- assign help_section = section.title -%}{%- endif -%}{%- endfor -%}{%- endfor %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": {{ page.url | absolute_url | append: "#article" | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "headline": {{ page.title | default: site.title | jsonify }},
+      "description": {{ page.description | default: site.description | jsonify }},
+      "inLanguage": "en-AU",
+      {% if help_section %}"articleSection": {{ help_section | jsonify }},
+      {% endif %}"dateModified": {{ site.time | date_to_xmlschema | jsonify }},
+      "isPartOf": { "@type": "WebSite", "@id": "https://www.treasury.pro/#website", "name": "TreasuryPro", "url": "https://www.treasury.pro/" },
+      "about": { "@type": "SoftwareApplication", "@id": "https://www.treasury.pro/#software", "name": "TreasuryPro" },
+      "publisher": { "@type": "Organization", "@id": "https://www.capix.net/#organization", "name": "CAPIX", "url": "https://www.capix.net" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "TreasuryPro", "item": "https://www.treasury.pro/" },
+        { "@type": "ListItem", "position": 2, "name": "Help", "item": {{ "/help/" | absolute_url | jsonify }} }{% if page.url != "/help/" %},
+        { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }} }{% endif %}
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="help">
 <a class="skip" href="#main">Skip to content</a>
@@ -24,6 +55,7 @@
     </a>
     <nav class="nav" aria-label="Main">
       <a href="/help/">Help home</a>
+      <a href="/faq/">FAQ</a>
       <a href="/">treasury.pro</a>
     </nav>
   </div>
@@ -60,5 +92,6 @@
   </div>
 </footer>
 <script src="/assets/help.js" defer></script>
+<script src="/assets/chat.js" defer></script>
 </body>
 </html>

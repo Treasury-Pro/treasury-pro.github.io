@@ -16,6 +16,65 @@
 <link rel="stylesheet" href="/brand/tokens.css">
 <link rel="stylesheet" href="/brand/components.css">
 <link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.capix.net/#organization",
+      "name": "CAPIX",
+      "url": "https://www.capix.net"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.treasury.pro/#website",
+      "url": "https://www.treasury.pro/",
+      "name": "TreasuryPro",
+      "inLanguage": "en-AU",
+      "publisher": { "@id": "https://www.capix.net/#organization" },
+      "hasPart": [
+        { "@type": "FAQPage", "@id": "https://www.treasury.pro/faq/#faq", "url": "https://www.treasury.pro/faq/", "name": "TreasuryPro: frequently asked questions" },
+        { "@type": "WebPage", "url": "https://www.treasury.pro/help/", "name": "TreasuryPro Help" }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.treasury.pro/#webpage",
+      "url": "https://www.treasury.pro/",
+      "name": "TreasuryPro by CAPIX | Treasury management for Microsoft Dynamics 365",
+      "description": "TreasuryPro is treasury management software from CAPIX, delivered as a service and built to work with Microsoft Dynamics 365.",
+      "inLanguage": "en-AU",
+      "isPartOf": { "@id": "https://www.treasury.pro/#website" },
+      "about": { "@id": "https://www.treasury.pro/#software" },
+      "relatedLink": ["https://www.treasury.pro/faq/", "https://www.treasury.pro/help/"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.treasury.pro/#software",
+      "name": "TreasuryPro",
+      "alternateName": "CAPIX Treasury",
+      "url": "https://www.treasury.pro/",
+      "description": "Treasury management software from CAPIX, delivered as a service and built to work with Microsoft Dynamics 365. Record deals, see cash and FX exposure in one place, and post journals to Microsoft Dynamics 365 Finance.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Treasury management system",
+      "operatingSystem": "Web browser",
+      "featureList": [
+        "Daily cash position across every bank and currency",
+        "Deal capture, confirmation, settlement and maturity tracking",
+        "FX and interest rate exposure and hedging",
+        "Counterparty limits",
+        "Accrual, revaluation and settlement journals to Microsoft Dynamics 365 Finance",
+        "Cash, debt, investment and exposure reports with export to Excel"
+      ],
+      "softwareHelp": { "@type": "CreativeWork", "url": "https://www.treasury.pro/help/" },
+      "subjectOf": { "@id": "https://www.treasury.pro/faq/#faq" },
+      "publisher": { "@id": "https://www.capix.net/#organization" },
+      "creator": { "@id": "https://www.capix.net/#organization" }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,6 +89,7 @@
       <a href="#features">Features</a>
       <a href="#dynamics">Dynamics 365</a>
       <a href="#platform">Platform</a>
+      <a href="/faq/">FAQ</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="tp-btn tp-btn--on-deep tp-btn--small" href="#contact">Book a demo</a>
@@ -183,6 +243,8 @@
         <a href="#features">Features</a>
         <a href="#dynamics">Dynamics 365</a>
         <a href="#platform">Platform</a>
+        <a href="/faq/">FAQ</a>
+        <a href="/help/">Help</a>
         <a href="https://www.capix.net">CAPIX</a>
         <a href="/brand/TreasuryPro-Brand-Guide.pdf">Brand guide (PDF)</a>
       </nav>
@@ -194,5 +256,6 @@
   </div>
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="/assets/chat.js" defer></script>
 </body>
 </html>

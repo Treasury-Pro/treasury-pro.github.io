@@ -1,0 +1,192 @@
+# The questions on /faq/, in groups. Each answer is Markdown (rendered with markdownify) and comes from the home page or
+# the online help: link the help topic it summarises, and keep it true to that topic. The page's FAQPage structured
+# data is made from the same answers, without their HTML.
+- title: About TreasuryPro
+  id: about
+  questions:
+    - q: What is TreasuryPro?
+      a: >-
+        TreasuryPro is treasury management software from CAPIX, delivered as a service and built to work with Microsoft
+        Dynamics 365. You record deals, see your cash and FX exposure in one place, and post journals to Dynamics 365
+        Finance, all in a web browser. CAPIX hosts and maintains it for you.
+    - q: Who makes TreasuryPro?
+      a: >-
+        [CAPIX](https://www.capix.net), the company behind CAPIX Treasury Software. TreasuryPro is the web-based,
+        software-as-a-service edition of CAPIX Treasury, a long-established Windows desktop application.
+    - q: How is TreasuryPro different from the CAPIX Treasury desktop application?
+      a: |-
+        TreasuryPro is built on the same foundation and gives you the same treasury functions, without installing software
+        or running database servers.
+
+        | | CAPIX Treasury (desktop) | TreasuryPro |
+        | --- | --- | --- |
+        | Platform | Windows desktop | Web browser |
+        | Front end | Microsoft Access | Web application |
+        | Database | Your Microsoft SQL Server | Hosted by CAPIX |
+        | Updates | Installed by your IT team | Applied by CAPIX |
+        | Delivery | On-premises licence | Subscription |
+    - q: We already use the CAPIX desktop application. Will TreasuryPro feel familiar?
+      a: >-
+        Yes. TreasuryPro's menus follow the desktop application's ribbon, so each page is where you knew it. Tell Me,
+        the page search (**Alt+Q**), also knows the pages' desktop names: typing *Add Deposit*, for example, finds
+        **Cash Book Entry**. If your organisation uses both against the same data, each user's permissions are the
+        same in both. See [Finding your way](/help/getting-started/).
+    - q: Who is TreasuryPro for?
+      a: >-
+        Treasury and finance teams that manage cash across several banks and currencies, deal in investments,
+        borrowings, FX or derivatives, and want those deals to reach the general ledger without keying them twice.
+        It is built to work with Microsoft Dynamics 365 Finance.
+
+- title: Features
+  id: features
+  questions:
+    - q: What can TreasuryPro do?
+      a: |-
+        Everything a treasury team does in a day, from the morning bank balance to the month-end journal:
+
+        - **Daily cash position:** balances across every bank and currency in one view, with today's movements and the
+          deals maturing this week.
+        - **Deal management:** capture investments, borrowings and FX deals, then track confirmations, settlements and
+          maturities.
+        - **FX and interest rate exposure:** measured by currency and maturity, with how much of it is hedged.
+        - **Counterparty limits:** set by bank and instrument, with usage visible before a deal is booked.
+        - **Journals to Dynamics 365:** accruals, revaluations and settlement journals posted to Dynamics 365 Finance.
+        - **Reporting:** cash, debt, investment and exposure reports, exported to Excel when you need them.
+    - q: Which kinds of deals and instruments does TreasuryPro handle?
+      a: |-
+        - [Foreign exchange](/help/fx/): FX spot and forward contracts, FX swaps, internal contracts with your own
+          units, and FX options valued with the Black-Scholes model.
+        - [Money market](/help/money-market/): short-term deposits, loans and securities such as commercial paper.
+        - [Deposits](/help/deposits/): deposits investors place with you, with their interest payments and withholding tax.
+        - [Amortisation](/help/amortisation/): loans and investments repaid or drawn down over a schedule.
+        - [Fixed interest](/help/fixed-income/): bonds, notes and floating rate notes.
+        - [Interest rate swaps](/help/swaps/), including cross currency swaps, [FRAs](/help/fra/) and
+          [interest rate options](/help/iro/) such as caps and floors.
+        - [Equities](/help/equities/): shares, rights and options.
+        - [Futures](/help/futures/): futures contracts for you or your clients, with netting and margins.
+    - q: Does TreasuryPro manage cash and bank reconciliation?
+      a: >-
+        Yes. The [cash book](/help/banking/) records the money moving through your bank accounts: the deposits,
+        withdrawals and transfers you enter, and the settlements of contracts in every other module. From it you
+        reconcile each account with the bank statement, calculate interest, and project balances forward. TreasuryPro
+        can also be configured to exchange files with your banks.
+    - q: Can TreasuryPro check counterparty limits?
+      a: >-
+        Yes. [Global limits](/help/admin/#admin-global-limits) set how much you may have outstanding with each
+        institution or group, overall and by subsidiary, instrument and currency, and
+        [Limit Utilisation](/help/admin/#admin-limit-utilisation) shows how much of each limit your open contracts use.
+        You see usage before a deal is booked, not after.
+    - q: Does TreasuryPro support hedge accounting?
+      a: >-
+        Yes. [Risk management](/help/risk/) records your cash flow and fair value hedge relationships, with what is
+        hedged, by which contracts, and the documentation each relationship needs. You can also set risk targets, such
+        as the share of debt to hold at fixed rates.
+    - q: Can we import deals and market data instead of typing them in?
+      a: >-
+        Yes, from workbooks: FX contracts (reviewed before they are saved as one batch), FX spot rates and forward
+        points, futures prices and equity prices. Public holidays can be imported from a workbook or an Outlook
+        calendar file. Yield curves and security rates are entered by date on the [Market data](/help/market-data/)
+        pages.
+    - q: What reports are there?
+      a: >-
+        Every report is in the [Report Manager](/help/reports/), grouped by module: positions, transaction lists,
+        accruals, revaluations, exposure, cash flow and cash book projections, limits and audit reports, among others.
+        **Preview** opens a report as a PDF to print or save, and **Send to Excel** downloads it as a workbook. Reports
+        are made when you ask for them, so they always show the latest data. See [Reports](/help/getting-started/reports/).
+
+- title: Microsoft Dynamics 365
+  id: dynamics
+  questions:
+    - q: How does TreasuryPro work with Microsoft Dynamics 365?
+      a: >-
+        TreasuryPro handles the treasury work an ERP isn't designed for, such as cash positions, deals, limits and
+        exposure, then hands the accounting to Dynamics 365 Finance as posted journals: accruals, revaluations and
+        settlements. Deals are entered once in TreasuryPro, and your ledger stays the single source of truth.
+    - q: How are the journals produced?
+      a: >-
+        You set up the [general ledger](/help/general-ledger/) once: your chart of accounts, and journal templates and
+        mappings that say which debit and credit accounts each kind of transaction posts to. Each period, General Ledger
+        Journals makes the journals of every module from those mappings and lists any exceptions, such as a transaction
+        without a mapping, before you save the batch. The accruals and revaluations of one batch are reversed in the next.
+    - q: Can journals go to a ledger other than Dynamics 365?
+      a: >-
+        TreasuryPro is built for Dynamics 365 Finance, but the journals can also be exported as files in other ledgers'
+        formats, including SAP, Oracle Financials, PeopleSoft, Sun Financials and Finance One, or as a delimited file to
+        load into your own database. See [General Ledger Journals](/help/general-ledger/#general-ledger-journals).
+    - q: Will our team find TreasuryPro easy to learn?
+      a: >-
+        TreasuryPro follows the design conventions of Dynamics 365 and Microsoft 365, and is laid out like Dynamics 365
+        Business Central, so its menus, lists and cards will be familiar. Any report or grid can be exported to Excel.
+        See [Working with pages](/help/getting-started/pages/).
+
+- title: Hosting and security
+  id: platform
+  questions:
+    - q: Do we need to install anything or run servers?
+      a: >-
+        No. TreasuryPro is software as a service: your team signs in from a browser on any work computer, and CAPIX runs
+        the application and the database. There are no servers for your IT team to maintain and no upgrades to schedule.
+    - q: Who applies updates?
+      a: >-
+        CAPIX. New features and fixes are applied for you, so every user works on the same, current release.
+    - q: How is our data protected?
+      a: >-
+        Your data is encrypted in transit, backed up regularly, and kept separate for each customer. Every sign-in,
+        sign-out, wrong password and password change is recorded, and every change to a contract is recorded in its
+        audit trail, with who made it and when.
+    - q: How do users sign in?
+      a: >-
+        Your organisation chooses. Users can sign in with your organisation's account through Microsoft Entra ID or
+        another identity provider, with a TreasuryPro password under password rules your organisation sets, or
+        automatically with their Windows account on your network. See [Signing in](/help/getting-started/signing-in/).
+    - q: Can we control what each person can do?
+      a: >-
+        Yes. An administrator gives each user one of three levels for each area of TreasuryPro: no access, read only, or
+        read and write. People see only the pages and actions their permissions allow. See
+        [Permissions](/help/getting-started/permissions/).
+
+- title: Using TreasuryPro
+  id: using
+  questions:
+    - q: Where can I find help while I'm using TreasuryPro?
+      a: >-
+        Select **?** in TreasuryPro's top bar: the [online help](/help/) opens at the topic for the page you are on.
+        You can also chat with the CAPIX support team using the chat button at the bottom right of TreasuryPro and of
+        this site.
+    - q: How do I find a page?
+      a: >-
+        Press **Alt+Q** (or select the magnifier) to open Tell Me, and type any word in the page's name. The Role
+        Explorer, the ≡ button on the menu bar, shows every menu and page on one screen. See
+        [Finding your way](/help/getting-started/).
+    - q: I can't sign in, or I've been locked out. What should I do?
+      a: >-
+        Check your email address (or network account) and password. After ten wrong passwords (or the number your
+        organisation sets) TreasuryPro locks you out for security reasons; your administrator can let you back in. If
+        your organisation's account is refused, your sign-in may not be linked to a TreasuryPro user yet: ask your
+        administrator. See [Troubleshooting](/help/getting-started/troubleshooting/).
+    - q: Why can't I see a page or button?
+      a: >-
+        Either your user doesn't have the permission it needs, or the page is not yet available in TreasuryPro. Try
+        Tell Me (**Alt+Q**) with the name you know, and ask your administrator if you need more access. See
+        [Permissions](/help/getting-started/permissions/).
+    - q: What does "Rejoining the server..." mean?
+      a: >-
+        TreasuryPro keeps a live connection to its server while a page is open. If it drops, for example when your
+        network changes or your computer wakes from sleep, TreasuryPro tries to reconnect by itself. If it can't, select
+        **Retry** or reload the page; work you hadn't saved may need to be entered again.
+    - q: Something went wrong and the page shows a reference. What do I do?
+      a: >-
+        Give the reference to your support contact, with what you were doing, so they can find the details. See
+        [Troubleshooting](/help/getting-started/troubleshooting/) for the messages you may see.
+
+- title: Getting TreasuryPro
+  id: buying
+  questions:
+    - q: How is TreasuryPro sold?
+      a: >-
+        As a subscription: CAPIX hosts, backs up and updates TreasuryPro for you. For pricing, contact
+        [CAPIX](https://www.capix.net).
+    - q: Can we see a demo?
+      a: >-
+        Yes. [Book a demo with the CAPIX team](https://www.capix.net): they'll walk through your cash, deals and
+        Dynamics 365 set-up, and show how TreasuryPro fits your treasury processes.

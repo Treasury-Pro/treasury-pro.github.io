@@ -1,0 +1,171 @@
+---
+layout: null
+permalink: /faq/
+title: Frequently asked questions
+description: Answers to common questions about TreasuryPro, treasury management software from CAPIX for Microsoft Dynamics 365.
+---
+{%- comment -%}
+  The FAQ. The questions and answers are in _data/faq.yml; this page shows them, with a contents list, and gives search
+  engines the same answers as FAQPage structured data. /FAQ (FAQ.html) redirects here.
+{%- endcomment -%}
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frequently asked questions | TreasuryPro by CAPIX</title>
+<meta name="description" content="{{ page.description | escape }}">
+<meta name="theme-color" content="#0b2a4a">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="/brand/logo/treasurypro-mark.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TreasuryPro">
+<meta property="og:title" content="TreasuryPro: frequently asked questions">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="/brand/tokens.css">
+<link rel="stylesheet" href="/brand/components.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "@id": {{ page.url | absolute_url | append: "#faq" | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "name": "TreasuryPro: frequently asked questions",
+      "description": {{ page.description | jsonify }},
+      "inLanguage": "en-AU",
+      "isPartOf": { "@type": "WebSite", "@id": "https://www.treasury.pro/#website", "name": "TreasuryPro", "url": "https://www.treasury.pro/" },
+      "about": { "@type": "SoftwareApplication", "@id": "https://www.treasury.pro/#software", "name": "TreasuryPro" },
+      "publisher": { "@type": "Organization", "@id": "https://www.capix.net/#organization", "name": "CAPIX", "url": "https://www.capix.net" },
+      "mainEntity": [
+        {%- for group in site.data.faq %}{% assign last_group = forloop.last %}{% for item in group.questions %}
+        {
+          "@type": "Question",
+          "name": {{ item.q | jsonify }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | markdownify | replace: "</td>", " </td>" | replace: "</th>", " </th>" | replace: "</li>", "; </li>" | strip_html | normalize_whitespace | strip | jsonify }} }
+        }{% unless last_group and forloop.last %},{% endunless %}
+        {%- endfor %}{% endfor %}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "TreasuryPro", "item": "https://www.treasury.pro/" },
+        { "@type": "ListItem", "position": 2, "name": "FAQ", "item": {{ page.url | absolute_url | jsonify }} }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="tp-logo tp-logo--on-deep" href="/" aria-label="TreasuryPro home">
+      <img src="/brand/logo/treasurypro-mark-white.svg" alt="" width="32" height="32">
+      <span class="tp-logo__word">Treasury<b>Pro</b></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/#dynamics">Dynamics 365</a>
+      <a href="/#platform">Platform</a>
+      <a href="/faq/" aria-current="page">FAQ</a>
+      <a href="/help/">Help</a>
+    </nav>
+    <a class="tp-btn tp-btn--on-deep tp-btn--small" href="/#contact">Book a demo</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="section section--deep faq-hero" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:0">
+      <div class="eyebrow">FAQ</div>
+      <h1 id="faq-title">Frequently asked questions</h1>
+      <p class="lead">What TreasuryPro does, how it works with Microsoft Dynamics 365, and how CAPIX hosts and looks after it. For step-by-step instructions, see the <a href="/help/">online help</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap faq">
+    <nav class="faq-toc" aria-label="Questions by topic">
+      <h2>Topics</h2>
+      <ul>
+        {%- for group in site.data.faq %}
+        <li><a href="#{{ group.id }}">{{ group.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+
+    <div class="faq-groups">
+      {%- for group in site.data.faq %}
+      <section class="faq-group" id="{{ group.id }}" aria-labelledby="{{ group.id }}-title">
+        <h2 id="{{ group.id }}-title">{{ group.title }}</h2>
+        {%- for item in group.questions %}
+        <details class="faq-item" id="{{ item.q | slugify }}">
+          <summary><h3>{{ item.q }}</h3></summary>
+          <div class="faq-answer">
+            {{ item.a | markdownify }}
+          </div>
+        </details>
+        {%- endfor %}
+      </section>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--deep" aria-labelledby="contact-title">
+  <div class="wrap cta">
+    <div>
+      <h2 id="contact-title">Still have a question?</h2>
+      <p class="lead">Chat with the CAPIX team using the chat button at the bottom right, or book a demo and see TreasuryPro with your own treasury processes.</p>
+    </div>
+    <a class="tp-btn tp-btn--on-deep" href="https://www.capix.net">Contact CAPIX</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="tp-logo tp-logo--on-deep" href="/" aria-label="TreasuryPro home">
+        <img src="/brand/logo/treasurypro-mark-white.svg" alt="" width="40" height="40">
+        <span><span class="tp-logo__word">Treasury<b>Pro</b></span><span class="tp-logo__by">by CAPIX</span></span>
+      </a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/#features">Features</a>
+        <a href="/#dynamics">Dynamics 365</a>
+        <a href="/#platform">Platform</a>
+        <a href="/faq/">FAQ</a>
+        <a href="/help/">Help</a>
+        <a href="https://www.capix.net">CAPIX</a>
+        <a href="/brand/TreasuryPro-Brand-Guide.pdf">Brand guide (PDF)</a>
+      </nav>
+    </div>
+    <div class="legal">
+      <p>&copy; {{ site.time | date: "%Y" }} CAPIX. TreasuryPro is a product of CAPIX.</p>
+      <p>Microsoft, Dynamics 365 and Microsoft 365 are trademarks of the Microsoft group of companies.</p>
+    </div>
+  </div>
+</footer>
+<script>
+  // A link to a question (/faq/#question) opens it.
+  function openFromHash() {
+    const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target && target.tagName === 'DETAILS') target.open = true;
+  }
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
+</script>
+<script src="/assets/chat.js" defer></script>
+</body>
+</html>

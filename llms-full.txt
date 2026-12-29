@@ -1,0 +1,39 @@
+---
+layout: null
+permalink: /llms-full.txt
+---
+{%- comment -%}
+  The FAQ and the whole online help as one Markdown file, for large language models (the llms-full.txt companion of
+  llms.txt). The FAQ comes from _data/faq.yml, as /faq/ shows it, with its links made absolute. The help topics come from
+  _data/help.yml, in the order of the help's side menu. Each page's Markdown source is included as it is, without its
+  front matter: site.pages would give the rendered HTML instead, because Jekyll renders the help pages before this file.
+  The Kramdown attribute lines ({: .help-meta}) are removed; the heading ids ({#...}) are kept, as they are the anchors
+  of the links below.
+{%- endcomment -%}
+{%- assign absolute = "](" | append: site.url | append: "/" -%}
+# TreasuryPro: frequently asked questions and the complete online help
+
+> TreasuryPro is treasury management software from CAPIX, delivered as a service and built to work with Microsoft Dynamics 365. Customers use it in a web browser, with nothing to install.
+
+This file holds the TreasuryPro FAQ ({{ "/faq/" | absolute_url }}), then every topic of the TreasuryPro online help ({{ "/help/" | absolute_url }}), in the order of the help's menu, as Markdown. Each part starts with its address. A heading written `### Name {#id}` can be linked as the topic's address followed by `#id`; TreasuryPro's **?** button opens the help at the heading for the page you are on. The site is written in Australian English. A shorter guide to the site is {{ "/llms.txt" | absolute_url }}.
+
+---
+
+Source: {{ "/faq/" | absolute_url }} (Frequently asked questions)
+
+# Frequently asked questions
+{% for group in site.data.faq %}
+## {{ group.title }}
+{% for item in group.questions %}
+### {{ item.q }}
+
+{{ item.a | replace: "](/", absolute | strip }}
+{% endfor %}{% endfor %}
+{%- for section in site.data.help %}{% for item in section.pages %}{% assign doc = site.pages | where: "url", item.url | first %}{% if doc %}{% capture raw %}{% include_relative {{ doc.path }} %}{% endcapture %}{% assign parts = raw | split: "---" %}{% assign front = parts[1] %}{% assign body = raw | remove_first: "---" | remove_first: front | remove_first: "---" | remove: "{: .help-meta}" | strip %}
+
+---
+
+Source: {{ item.url | absolute_url }} ({{ section.title }} / {{ item.title }})
+
+{{ body }}
+{% endif %}{% endfor %}{% endfor %}

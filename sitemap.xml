@@ -1,0 +1,30 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+{%- comment -%}
+  The sitemap for search engines (https://www.sitemaps.org). The home page has no front matter, so Jekyll copies it as a
+  static file and it is not in site.pages: it is listed by hand. The help pages are listed from site.pages, as
+  sitemap.json and help/pages.json list them, so a new help page appears here once it is published.
+{%- endcomment -%}
+{%- assign docs = site.pages | where_exp: "p", "p.url contains '/help/'" | where_exp: "p", "p.title != nil" | sort: "url" -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>{{ "/" | absolute_url | xml_escape }}</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>{{ "/faq/" | absolute_url | xml_escape }}</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+{%- for p in docs %}
+  <url>
+    <loc>{{ p.url | absolute_url | xml_escape }}</loc>
+    <changefreq>weekly</changefreq>
+    <priority>{% if p.url == "/help/" %}0.8{% else %}0.6{% endif %}</priority>
+  </url>
+{%- endfor %}
+</urlset>
