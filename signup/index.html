@@ -1,0 +1,250 @@
+---
+layout: null
+permalink: /signup/
+title: Sign up for TreasuryPro
+description: Book a TreasuryPro demonstration, or start a subscription for your organisation and its users.
+---
+{%- comment -%}
+  The sign-up page: a request for a demonstration or a new subscription. assets/signup.js posts it to TreasuryPro
+  (POST https://app.treasury.pro/api/signup), which stores it, emails the contact person a confirmation and tells the
+  CAPIX team in Chatwoot. See the app repository's docs/signup.md, and README.md here.
+{%- endcomment -%}
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sign up | TreasuryPro by CAPIX</title>
+<meta name="description" content="{{ page.description | escape }}">
+<meta name="theme-color" content="#0b2a4a">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="/brand/logo/treasurypro-mark.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TreasuryPro">
+<meta property="og:title" content="Sign up for TreasuryPro">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="/brand/tokens.css">
+<link rel="stylesheet" href="/brand/components.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": {{ page.url | absolute_url | append: "#webpage" | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "name": "Sign up for TreasuryPro",
+      "description": {{ page.description | jsonify }},
+      "inLanguage": "en-AU",
+      "isPartOf": { "@type": "WebSite", "@id": "https://www.treasury.pro/#website", "name": "TreasuryPro", "url": "https://www.treasury.pro/" },
+      "about": { "@type": "SoftwareApplication", "@id": "https://www.treasury.pro/#software", "name": "TreasuryPro" },
+      "publisher": { "@type": "Organization", "@id": "https://www.capix.net/#organization", "name": "CAPIX", "url": "https://www.capix.net" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "TreasuryPro", "item": "https://www.treasury.pro/" },
+        { "@type": "ListItem", "position": 2, "name": "Sign up", "item": {{ page.url | absolute_url | jsonify }} }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="tp-logo tp-logo--on-deep" href="/" aria-label="TreasuryPro home">
+      <img src="/brand/logo/treasurypro-mark-white.svg" alt="" width="32" height="32">
+      <span class="tp-logo__word">Treasury<b>Pro</b></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/#dynamics">Dynamics 365</a>
+      <a href="/#platform">Platform</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/help/">Help</a>
+    </nav>
+    <a class="tp-btn tp-btn--on-deep tp-btn--small" href="/signup/" aria-current="page">Sign up</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="section section--deep faq-hero" aria-labelledby="signup-title">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:0">
+      <div class="eyebrow">Sign up</div>
+      <h1 id="signup-title" tabindex="-1">See TreasuryPro, or start your subscription</h1>
+      <p class="lead">Tell us about your organisation and who will use TreasuryPro. We'll email you a confirmation straight away, and the CAPIX team will be in touch to arrange a demonstration or set up your organisation.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap signup">
+    <div id="signup-status" class="signup-status" role="status" tabindex="-1" hidden></div>
+
+    <form id="signup-form" class="signup-form" novalidate>
+      <fieldset class="signup-card">
+        <legend><h2>What would you like?</h2></legend>
+        <div class="signup-choices">
+          <label class="signup-choice">
+            <input type="radio" name="request" value="Demo" required checked>
+            <span><strong>Book a demonstration</strong><span>See TreasuryPro with your own treasury processes.</span></span>
+          </label>
+          <label class="signup-choice">
+            <input type="radio" name="request" value="Subscription" required>
+            <span><strong>Start a subscription</strong><span>Set up TreasuryPro for your organisation and its users.</span></span>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="signup-card">
+        <legend><h2>Your organisation</h2></legend>
+        <p class="signup-hint">This is the organisation TreasuryPro will be set up for.</p>
+        <div class="signup-grid">
+          <div class="signup-field signup-field--wide">
+            <label for="organisation">Organisation name <span class="signup-required">required</span></label>
+            <input id="organisation" name="organisation" autocomplete="organization" maxlength="200" required>
+          </div>
+          <div class="signup-field">
+            <label for="country">Country <span class="signup-required">required</span></label>
+            <input id="country" name="country" autocomplete="country-name" maxlength="100" required>
+          </div>
+          <div class="signup-field">
+            <label for="sign-in">How will your users sign in?</label>
+            <select id="sign-in" name="signIn">
+              <option value="">Not sure yet</option>
+              <option>Microsoft Entra ID (Microsoft 365 accounts)</option>
+              <option>Another identity provider</option>
+              <option>TreasuryPro passwords</option>
+            </select>
+          </div>
+          <div class="signup-field">
+            <label for="dynamics">Do you use Microsoft Dynamics 365 Finance?</label>
+            <select id="dynamics" name="dynamics">
+              <option value="">Prefer not to say</option>
+              <option>Yes</option>
+              <option>Planning to</option>
+              <option>No</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="signup-card">
+        <legend><h2>Your details</h2></legend>
+        <div class="signup-grid">
+          <div class="signup-field">
+            <label for="first-name">First name <span class="signup-required">required</span></label>
+            <input id="first-name" name="firstName" autocomplete="given-name" maxlength="100" required>
+          </div>
+          <div class="signup-field">
+            <label for="last-name">Last name <span class="signup-required">required</span></label>
+            <input id="last-name" name="lastName" autocomplete="family-name" maxlength="100" required>
+          </div>
+          <div class="signup-field">
+            <label for="email">Work email <span class="signup-required">required</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="256" required>
+          </div>
+          <div class="signup-field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="50" placeholder="+61 2 9000 0000">
+          </div>
+          <div class="signup-field signup-field--wide">
+            <label for="job-title">Job title</label>
+            <input id="job-title" name="jobTitle" autocomplete="organization-title" maxlength="100">
+          </div>
+        </div>
+        <label class="signup-check">
+          <input type="checkbox" name="contactIsUser" checked>
+          <span>I'll use TreasuryPro too (add me as a user and administrator)</span>
+        </label>
+      </fieldset>
+
+      <fieldset class="signup-card">
+        <legend><h2>TreasuryPro users</h2></legend>
+        <p class="signup-hint">Who else will use TreasuryPro? Each person signs in with their own email address. You can leave this empty for a demonstration, and CAPIX can add more users later.</p>
+        <div id="signup-users" class="signup-users"></div>
+        <button type="button" id="signup-add-user" class="tp-btn tp-btn--secondary tp-btn--small">Add another user</button>
+        <template id="signup-user-template">
+          <div class="signup-user">
+            <div class="signup-user__head">
+              <span class="signup-user__number">User</span>
+              <button type="button" class="signup-user__remove" aria-label="Remove this user">Remove</button>
+            </div>
+            <div class="signup-grid">
+              <div class="signup-field">
+                <label data-for="name">Name</label>
+                <input data-field="name" autocomplete="off" maxlength="200">
+              </div>
+              <div class="signup-field">
+                <label data-for="email">Email</label>
+                <input data-field="email" type="email" autocomplete="off" maxlength="256">
+              </div>
+            </div>
+            <label class="signup-check">
+              <input type="checkbox" data-field="admin">
+              <span>Administrator (manages users and permissions)</span>
+            </label>
+          </div>
+        </template>
+      </fieldset>
+
+      <fieldset class="signup-card">
+        <legend><h2>Anything else?</h2></legend>
+        <div class="signup-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" maxlength="4000" placeholder="For example, the banks and modules you use, or when you'd like to start."></textarea>
+        </div>
+        <div class="signup-trap" aria-hidden="true">
+          <label for="website">Leave this empty</label>
+          <input id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <label class="signup-check">
+          <input type="checkbox" name="consent" required>
+          <span>I agree that CAPIX may keep these details and contact me about TreasuryPro. <span class="signup-required">required</span></span>
+        </label>
+        <div id="signup-turnstile" class="signup-turnstile" hidden></div>
+        <div class="signup-actions">
+          <button type="submit" class="tp-btn tp-btn--primary">Send</button>
+        </div>
+      </fieldset>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="tp-logo tp-logo--on-deep" href="/" aria-label="TreasuryPro home">
+        <img src="/brand/logo/treasurypro-mark-white.svg" alt="" width="40" height="40">
+        <span><span class="tp-logo__word">Treasury<b>Pro</b></span><span class="tp-logo__by">by CAPIX</span></span>
+      </a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/#features">Features</a>
+        <a href="/#dynamics">Dynamics 365</a>
+        <a href="/#platform">Platform</a>
+        <a href="/faq/">FAQ</a>
+        <a href="/help/">Help</a>
+        <a href="/signup/">Sign up</a>
+        <a href="https://www.capix.net">CAPIX</a>
+      </nav>
+    </div>
+    <div class="legal">
+      <p>&copy; {{ site.time | date: "%Y" }} CAPIX. TreasuryPro is a product of CAPIX.</p>
+      <p>Microsoft, Dynamics 365 and Microsoft 365 are trademarks of the Microsoft group of companies.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/signup.js" defer></script>
+<script src="/assets/chat.js" defer></script>
+</body>
+</html>

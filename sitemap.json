@@ -18,6 +18,11 @@ permalink: /sitemap.json
       "url": {{ faq.url | absolute_url | jsonify }},
       "title": {{ faq.title | jsonify }},
       "description": {{ faq.description | jsonify }}
+    },{% assign signup = site.pages | where: "url", "/signup/" | first %}
+    {
+      "url": {{ signup.url | absolute_url | jsonify }},
+      "title": {{ signup.title | jsonify }},
+      "description": {{ signup.description | jsonify }}
     }{% for p in docs %},
     {
       "url": {{ p.url | absolute_url | jsonify }},

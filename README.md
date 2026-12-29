@@ -43,6 +43,18 @@ The FAQ at [`/faq/`](faq/index.html) shows the questions and answers in [`_data/
 search engines the same answers as FAQPage structured data. Edit the YAML to add or change a question; keep each answer
 true to the home page or the help topic it links. `/FAQ` ([`FAQ.html`](FAQ.html)) redirects to `/faq/`.
 
+### Sign-up
+
+The sign-up page at [`/signup/`](signup/index.html) asks for a demonstration or a new subscription: the organisation
+(the new TreasuryPro client), the contact person and the people who will use TreasuryPro. GitHub Pages cannot store a
+form, so [`assets/signup.js`](assets/signup.js) posts it to TreasuryPro, `POST https://app.treasury.pro/api/signup`.
+The app keeps the request, emails the contact person a confirmation with a reference, and opens a conversation for the
+CAPIX team in Chatwoot; CAPIX then sets the organisation and its users up. The app only accepts it from
+`https://www.treasury.pro` (its `SignUp:AllowedOrigins`), a few times per address, and with a
+Turnstile token for the action `signup` (the widget and its public site key are in `assets/signup.js`; the app holds
+the secret key). The app's side is documented in its
+repository's `docs/signup.md`.
+
 ### Support chat
 
 Every page (`index.html`, `404.html` and `_layouts/help.html`) loads [`assets/chat.js`](assets/chat.js), the Chatwoot

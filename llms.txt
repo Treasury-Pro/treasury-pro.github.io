@@ -17,6 +17,7 @@ In TreasuryPro, the **?** button in the top bar opens the help at the topic for 
 
 - [TreasuryPro home page]({{ "/" | absolute_url }}): what TreasuryPro is and who it is for.
 - [Frequently asked questions]({{ "/faq/" | absolute_url }}): what TreasuryPro does, how it works with Dynamics 365, hosting and security, and getting a demo.
+- [Sign up]({{ "/signup/" | absolute_url }}): book a demonstration, or start a subscription for an organisation and its users; the CAPIX team confirms by email and sets the organisation up.
 {% for section in site.data.help %}
 ## {{ section.title }}
 {% for item in section.pages %}{% assign doc = site.pages | where: "url", item.url | first %}

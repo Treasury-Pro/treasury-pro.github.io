@@ -20,6 +20,11 @@ permalink: /sitemap.xml
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>{{ "/signup/" | absolute_url | xml_escape }}</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
 {%- for p in docs %}
   <url>
     <loc>{{ p.url | absolute_url | xml_escape }}</loc>

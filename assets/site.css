@@ -145,6 +145,49 @@ p { margin: 0; }
 .faq-answer th { color: var(--ink); }
 .faq-answer td:first-child { font-weight: 600; white-space: nowrap; }
 
+/* Sign-up */
+.signup { max-width: 52rem; display: grid; gap: var(--space-6); }
+.signup [hidden] { display: none !important; }
+.signup-form { display: grid; gap: var(--space-6); }
+.signup-card { margin: 0; min-width: 0; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); padding: var(--space-6); display: grid; gap: var(--space-4); }
+.signup-card legend { padding: 0; float: left; width: 100%; }
+.signup-card legend + * { clear: both; }
+.signup-card h2 { font-size: 22px; line-height: 28px; }
+.signup-hint { color: var(--ink-muted); }
+.signup-grid { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
+.signup-field { display: grid; gap: var(--space-1); align-content: start; }
+.signup-field--wide { grid-column: 1 / -1; }
+.signup-field label { font-weight: 600; font-size: 14px; }
+.signup-required { font-weight: 400; font-size: 12px; color: var(--ink-muted); }
+.signup-field input, .signup-field select, .signup-field textarea { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius-sm); padding: var(--space-2) var(--space-3); min-height: 40px; width: 100%; }
+.signup-field textarea { resize: vertical; }
+.signup-field input:focus-visible, .signup-field select:focus-visible, .signup-field textarea:focus-visible, .signup-check input:focus-visible, .signup-choice input:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 1px; }
+.signup-form [aria-invalid="true"] { border-color: var(--negative); }
+.signup-error { color: var(--negative); font-size: 14px; }
+.signup-choices { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
+.signup-choice { display: flex; gap: var(--space-3); align-items: flex-start; border: 1px solid var(--line-strong); border-radius: var(--radius-md); padding: var(--space-4); cursor: pointer; }
+.signup-choice:has(input:checked) { border-color: var(--brand); box-shadow: inset 0 0 0 1px var(--brand); background: var(--brand-soft); }
+.signup-choice input { margin-top: 4px; accent-color: var(--brand); }
+.signup-choice > span { display: grid; gap: var(--space-1); }
+.signup-choice > span > span { color: var(--ink-muted); font-size: 15px; }
+.signup-check { display: flex; gap: var(--space-3); align-items: flex-start; flex-wrap: wrap; }
+.signup-check input { margin-top: 4px; accent-color: var(--brand); }
+.signup-check > span { flex: 1; min-width: 0; }
+.signup-check .signup-error { flex-basis: 100%; }
+.signup-users { display: grid; gap: var(--space-4); }
+.signup-user { border: 1px dashed var(--line-strong); border-radius: var(--radius-md); padding: var(--space-4); display: grid; gap: var(--space-3); }
+.signup-user__head { display: flex; justify-content: space-between; align-items: center; }
+.signup-user__number { font-weight: 600; font-size: 14px; color: var(--ink-muted); }
+.signup-user__remove { font: inherit; font-size: 14px; color: var(--brand); background: none; border: 0; padding: var(--space-1); cursor: pointer; text-decoration: underline; }
+#signup-add-user { justify-self: start; }
+.signup-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.signup-actions { display: flex; justify-content: flex-end; }
+.signup-actions .tp-btn { min-width: 160px; }
+.signup-status { border-radius: var(--radius-md); padding: var(--space-4) var(--space-6); font-weight: 600; }
+.signup-status ul { margin: var(--space-2) 0 0; padding-left: 20px; font-weight: 400; }
+.signup-status--success { background: var(--brand-soft); border: 1px solid var(--positive); }
+.signup-status--error { background: var(--surface-alt); border: 1px solid var(--negative); }
+
 /* 404 */
 .notfound { min-height: 60vh; display: grid; align-content: center; gap: var(--space-6); }
 .notfound h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; }
