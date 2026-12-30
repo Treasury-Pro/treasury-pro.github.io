@@ -405,6 +405,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *FX Interest Payments*, *Interest Payments Register*, *FX Payments*
 {: .help-meta}
 
+### FX Register: Summary of Exposures {#reports-fx-exposure-summary}
+
+For each foreign currency, the interest on the money market contracts and the swaps beside the FX contracts, FX options and bank balances that hedge it, with the percentage hedged.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Summary of Exposures*, *FX Exposure Summary*, *Percentage Hedged*
+{: .help-meta}
+
 ### FX Spot Rate History {#reports-fx-spot-rate-history}
 
 The history of FX spot rates for the currencies and dates you choose.
