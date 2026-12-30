@@ -396,6 +396,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *Maturing Transactions*, *FX Maturities*, *Due Within 5 Days*
 {: .help-meta}
 
+### FX Register: FX Payments {#reports-fx-interest-payments}
+
+The interest on the money market contracts, the net interest to pay on the swaps, and the FX contracts, by maturity.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *FX Interest Payments*, *Interest Payments Register*, *FX Payments*
+{: .help-meta}
+
 ### FX Spot Rate History {#reports-fx-spot-rate-history}
 
 The history of FX spot rates for the currencies and dates you choose.
