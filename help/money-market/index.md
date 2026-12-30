@@ -133,6 +133,15 @@ Permission: `RPManager`, Reports: the Report Manager
 Tell Me also finds it as: *MM Accrual Cheque Requisition*, *Interest Cheque Requisition*
 {: .help-meta}
 
+### MM Average Interest Earnings {#reports-money-market-average-interest}
+
+The money market contracts running in the period and the fixed interest contracts held at its end, by institution, with their interest, capital value and average rates.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Average Interest*, *Average Interest Rate*, *Interest Earnings*
+{: .help-meta}
+
 ### MM Movements Report {#reports-money-market-movements}
 
 Movements in money market contracts over a period.
