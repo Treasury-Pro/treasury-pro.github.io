@@ -45,3 +45,23 @@ Maintains the periods FRA limits are measured over.
 Menu: **Contracts › Long Term Debt/Investments**  
 Permission: `FRADESCRIPTION`, Interest rate FRAs: the contract descriptions
 {: .help-meta}
+
+## Reports
+
+### Interest Rate FRA Monthly Cashflow Report {#reports-fra-cashflow}
+
+The interest due on your open FRAs in a period, by date, with a total for each month.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *FRA Cashflow*, *FRA Interest by Month*
+{: .help-meta}
+
+### Interest Rate FRA Transaction List {#reports-fra-transaction-list}
+
+Your open FRAs with their settlement and maturity dates, whether each borrows or lends, and the total of their principals.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *FRA Transaction List*, *FRA Contracts Report*
+{: .help-meta}
