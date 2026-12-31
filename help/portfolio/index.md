@@ -5,11 +5,33 @@ description: Reports that look across your whole portfolio of debt, investments 
 
 # Portfolio analysis
 
-Portfolio analysis looks across the contracts of several business areas: how much debt is outstanding, for how long, and at what rate.
+Portfolio analysis looks across the contracts of several business areas: how much is outstanding, for how long, with whom and at what rate.
 
 ## Reports
 
 The forecasts show twelve months from the date you choose. The columns run January to December, so a month earlier in the year than your date is next year's. Amounts are in millions and are not converted between currencies: choose one currency for a total you can rely on. The report says so when it adds several together.
+
+The asset allocation converts to your home currency and the counterparty performance to your FX base currency; both name any currency without an exchange rate and leave it out of the totals.
+
+The interest exposure profile puts each contract in the period in which its interest rate is next set. A contract that has not started yet is also taken out, in the period in which it starts. Choose how long the periods are under **Period (Days)**.
+
+### Asset Allocation Report {#reports-portfolio-asset-allocation}
+
+The money market and fixed interest contracts as shares of their sector and of the portfolio.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *portfolio weights*, *sector share*
+{: .help-meta}
+
+### Counterparty Performance Report {#reports-portfolio-counterparty-performance}
+
+What was dealt with each institution in the period, and its share, by transaction type and currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *counterparty volume*, *share of volume*
+{: .help-meta}
 
 ### Debt Portfolio Forecast - Average Period {#reports-portfolio-debt-forecast-average}
 
@@ -45,6 +67,24 @@ The same debt by type alone, with the current and long-term portions' totals.
 Menu: **Contracts › Reporting**  
 Permission: `RPManager`, Reports: the Report Manager  
 Tell Me also finds it as: *debt portfolio summary*
+{: .help-meta}
+
+### Portfolio Interest Exposure Profile {#reports-portfolio-interest-exposure-profile}
+
+The principal by the period in which its interest rate is next set, with its days, rate and accrual.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *gap profile*, *repricing gap*, *rate reset*
+{: .help-meta}
+
+### Portfolio Valuation A {#reports-portfolio-valuation-a}
+
+The money market and fixed interest contracts with the interest paid, amortised and accrued in the period.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *accrued and amortised interest*
 {: .help-meta}
 
 ### Short Term Debt Portfolio Forecast - Average Period {#reports-portfolio-short-term-forecast-average}

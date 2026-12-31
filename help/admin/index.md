@@ -224,6 +224,10 @@ Maintains TreasuryPro users and links each one to the account they sign in with.
 
 The **Active** tick decides whether a user can sign in. After ten wrong passwords (or the number set in Security Settings) TreasuryPro makes the user inactive and tells them to contact their administrator. To let them back in, tick **Active** and select **Save**. You cannot make yourself inactive.
 
+**New** adds a user: enter their name and, if you like, choose another user under **Copy Permissions From** to give them the same permissions. Then enter how they sign in on the Users page. A new user has no password and no permissions until you give them some. Select a user's name to change their title, name or initials.
+
+**Delete**, on the user's page, removes an inactive user and their permissions. It is rarely needed: an inactive user cannot sign in, and keeping them keeps their name on past work.
+
 **TreasuryPro Password** gives a user a password, or changes or removes it. The user needs an email address or a network account first.
 
 Menu: **Admin › Users**  

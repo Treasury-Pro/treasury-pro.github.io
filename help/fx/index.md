@@ -19,6 +19,8 @@ FX spot rates and forward points are entered on **FX Rates**.
 
 Lists your FX contracts (forward exchange and spot deals with external counterparties) by status: unconfirmed, open, closed and more. From here you view, confirm, modify, delete, settle, close and roll contracts.
 
+**Revalue**, beside an open contract, values it at a date you choose: the current spot rate, the spot rate adjusted by the forward points to its value date, and the gain or loss against the contract's own rate.
+
 Menu: **Contracts › Foreign Exchange Processing**  
 Permission: depends on what you do on the page  
 Tell Me also finds it as: *Foreign Exchange External Contracts*, *FX Deals*
@@ -134,7 +136,7 @@ Tell Me also finds it as: *Foreign Exchange Option Contracts*
 
 ### New FX Option {#fx-options-new}
 
-Enters a new FX option: buy or sell, call or put, the currencies, strike, expiry and premium.
+Enters a new FX option: buy or sell, call or put, the currencies, strike, expiry and premium. When you leave an interest rate at 0, Calculate Premium reads it from the yield curve chosen for its currency.
 
 Menu: **Contracts › Foreign Exchange Processing**  
 Permission: `FONew`, FX options: enter new contracts
