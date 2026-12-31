@@ -279,3 +279,167 @@ Menu: **Admin › Setup**
 Permission: `BSSetup`, Base system: set-up tables (write access to send a test)  
 Tell Me also finds it as: *Test Email*, *Email Service*, *Send Test Email*
 {: .help-meta}
+
+## Reports
+
+### Admin Audit Trail Report {#reports-admin-audit-trail}
+
+The activity log in a period: sign-ins, password changes and other actions, by time.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager, with `BSUsers`, Base system: maintain users  
+Tell Me also finds it as: *Activity Log Report*, *Sign-In Log*
+{: .help-meta}
+
+### Admin Client Letter Setup {#reports-admin-client-letter}
+
+A letter page for each institution's contact, with the date, the address and the salutation.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Client Letters*, *Letter to Clients*
+{: .help-meta}
+
+### Admin Client Mailing Labels {#reports-admin-mailing-labels}
+
+An address label for each institution's contact.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Address Labels*, *Client Labels*
+{: .help-meta}
+
+### Admin Daily Activities Report {#reports-admin-daily-activities}
+
+The changes made to every module's contracts in a period, by module and type.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Contract Changes*, *Activities Report*
+{: .help-meta}
+
+### Admin Facility Report {#reports-admin-facilities}
+
+The credit facilities with their institution, dates, currency and amount.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Credit Facilities Report*, *Facility List*
+{: .help-meta}
+
+### Admin List of Institutions {#reports-admin-institutions}
+
+The institutions by code, with their address, rating and currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Institutions Report*, *Counterparty List*
+{: .help-meta}
+
+### Admin List of Unconfirmed Transactions {#reports-admin-unconfirmed-transactions}
+
+Every module's unconfirmed contracts, by docket.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Unconfirmed Contracts Report*, *Contracts to Confirm*
+{: .help-meta}
+
+### Admin List of Units {#reports-admin-units}
+
+The units by code, with their address, contact and currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Units Report*, *Unit List*
+{: .help-meta}
+
+### Admin List of User Permissions {#reports-admin-user-permissions}
+
+Each user with the rights stored for them.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager, with `BSUsers`, Base system: maintain users  
+Tell Me also finds it as: *Permissions Report*, *User Rights Report*
+{: .help-meta}
+
+### Admin Standard Settlement Instructions Report {#reports-admin-settlement-instructions}
+
+Each institution's standard settlement instructions.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *SSI Report*, *Settlement Instructions Report*
+{: .help-meta}
+
+### Admin Static Fees Report {#reports-admin-static-fees}
+
+The fees worked out on the credit facilities' amounts, for the periods that end in the report's.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *facility fees*
+{: .help-meta}
+
+### Fees Detail Report {#reports-admin-fee-details}
+
+The fee records of a period with their tax, by currency and date.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *fee records*, *fee tax*
+{: .help-meta}
+
+### Global Facilities Report {#reports-admin-global-facilities}
+
+The contracts drawn on each credit facility, in its currency, and what is left of it.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *facility utilisation*, *facility limits*
+{: .help-meta}
+
+### Global Limits Report {#reports-admin-global-limits}
+
+Each institution's limits by instrument, what is used of them and what is left.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *limit utilisation*, *counterparty limits*
+{: .help-meta}
+
+### Maturity Profile Report {#reports-admin-maturity-profile}
+
+The credit facilities by the financial year they mature in, with what is outstanding on them, in millions.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *facility maturities*, *fiscal year*
+{: .help-meta}
+
+### Monthly Treasury Position Report {#reports-admin-treasury-position}
+
+The debt drawn on each credit facility by unit and type, and the swaps, in the home currency.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *debt position*, *drawn debt*
+{: .help-meta}
+
+### Portfolio Valuation {#reports-admin-portfolio-valuation}
+
+The open money market and fixed interest contracts with their cost, accrued income, market value and profit or loss.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *portfolio analysis*, *market value*
+{: .help-meta}
+
+### Static Data Audit Trail Report {#reports-admin-static-data-audit-trail}
+
+The changes made to the set-up tables in a period, by module and table.
+
+Menu: **Contracts › Reporting**  
+Permission: `RPManager`, Reports: the Report Manager  
+Tell Me also finds it as: *Static Data Changes*, *Set-Up Audit Trail*
+{: .help-meta}
