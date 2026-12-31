@@ -39,6 +39,7 @@ TreasuryPro by CAPIX is treasury management software you use in your browser. Th
 | --- | --- |
 | [Banking and cash book](banking/) | Bank accounts, the cash book, reconciliation and projections |
 | [Market data](market-data/) | Yield curves and the prices of securities, futures and equities |
+| [Portfolio analysis](portfolio/) | Forecasts and reports across your debt, investments and swaps |
 | [Risk management](risk/) | Hedge relationships and risk targets |
 | [General ledger](general-ledger/) | How journals are produced for your ledger |
 | [Report Manager](reports/) | Every report in one list |

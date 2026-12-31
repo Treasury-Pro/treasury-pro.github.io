@@ -24,6 +24,7 @@
   pages:
     - { title: Banking and cash book, url: /help/banking/ }
     - { title: Market data, url: /help/market-data/ }
+    - { title: Portfolio analysis, url: /help/portfolio/ }
     - { title: Risk management, url: /help/risk/ }
     - { title: General ledger, url: /help/general-ledger/ }
     - { title: Report Manager, url: /help/reports/ }
