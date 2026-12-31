@@ -17,7 +17,7 @@ The interest exposure profile puts each contract in the period in which its inte
 
 ### Asset Allocation Report {#reports-portfolio-asset-allocation}
 
-The money market and fixed interest contracts as shares of their sector and of the portfolio.
+What you held at a date, as shares of its sector and of the portfolio: the money market, fixed interest and equity contracts, with their face and market values. A borrowing is negative.
 
 Menu: **Contracts › Reporting**  
 Permission: `RPManager`, Reports: the Report Manager  

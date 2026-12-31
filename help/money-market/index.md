@@ -333,7 +333,7 @@ Tell Me also finds it as: *MM Limits by Institution*, *Limits by Institution*
 
 ### MM Overall Derivatives Limits Report {#reports-money-market-derivatives-limits}
 
-Overall derivatives limits and their use.
+Each institution's lending limit, how much of it the money market contracts, swaps, FRAs, interest rate options and futures use, and what remains. A derivative uses a percentage of its amount, set by term in each area's Limit Periods.
 
 Menu: **Contracts › Reporting**  
 Permission: `RPManager`, Reports: the Report Manager  

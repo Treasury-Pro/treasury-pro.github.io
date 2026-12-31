@@ -13,7 +13,7 @@ Most of these pages are on the **Admin** menu. You need the permission shown wit
 
 ### Treasury Details {#admin-treasury-details}
 
-Records your treasury's own details: its name, address, home currency and the other settings every module uses.
+Records your treasury's own details: its name, address, home currency and the other settings every module uses. The FID Rate is the financial institutions duty for a year, as a fraction (0.0006 is 0.06%), charged on money market lends in the home currency; leave it at 0 where there is no such duty.
 
 Menu: **Admin › Setup**  
 Permission: `BSSetup`, Base system: set-up tables  

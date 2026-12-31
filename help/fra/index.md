@@ -59,7 +59,7 @@ Tell Me also finds it as: *FRA Cashflow*, *FRA Interest by Month*
 
 ### Interest Rate FRA Transaction List {#reports-fra-transaction-list}
 
-Your open FRAs with their settlement and maturity dates, whether each borrows or lends, and the total of their principals.
+Your open FRAs that run in the period you choose, with their settlement and maturity dates, whether each borrows or lends, and the total of their principals.
 
 Menu: **Contracts › Reporting**  
 Permission: `RPManager`, Reports: the Report Manager  
